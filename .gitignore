@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.vscode/
+Thumbs.db
+*.bak
+# Khong commit game goc
+*.EXE
+*.COM
+*.TBL.bak
