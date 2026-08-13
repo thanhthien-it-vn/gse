@@ -7,9 +7,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "藥草",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuoc co",
+    "abbrev": "TC",
+    "status": "done"
   },
   {
     "id": "ITEM_000034",
@@ -19,9 +19,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "傷藥",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuoc thuong",
+    "abbrev": "TT",
+    "status": "done"
   },
   {
     "id": "ITEM_000068",
@@ -31,9 +31,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "聖藥",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuoc than",
+    "abbrev": "Tt",
+    "status": "done"
   },
   {
     "id": "ITEM_00009C",
@@ -43,9 +43,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "復靈丹",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hoi mana",
+    "abbrev": "Mana",
+    "status": "done"
   },
   {
     "id": "ITEM_0000D0",
@@ -55,9 +55,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "癒合露",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hoi mau",
+    "abbrev": "Mau",
+    "status": "done"
   },
   {
     "id": "ITEM_000104",
@@ -67,9 +67,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神賜之葉",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "La than troi ban",
+    "abbrev": "La",
+    "status": "done"
   },
   {
     "id": "ITEM_000138",
@@ -79,9 +79,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "妖精酒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ruou yeu tinh",
+    "abbrev": "Ruou",
+    "status": "done"
   },
   {
     "id": "ITEM_00016C",
@@ -91,9 +91,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "慈愛之水",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nuoc tu bi",
+    "abbrev": "Tu bi",
+    "status": "done"
   },
   {
     "id": "ITEM_0001A0",
@@ -103,9 +103,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "不死甘露",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cam chat bat tu",
+    "abbrev": "Cam",
+    "status": "done"
   },
   {
     "id": "ITEM_0001D4",
@@ -115,9 +115,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "解毒劑",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giai doc",
+    "abbrev": "GD",
+    "status": "done"
   },
   {
     "id": "ITEM_000208",
@@ -127,9 +127,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "眼藥",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuoc mat",
+    "abbrev": "TM",
+    "status": "done"
   },
   {
     "id": "ITEM_00023C",
@@ -139,9 +139,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "秘孔針",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kim huyet",
+    "abbrev": "Kim",
+    "status": "done"
   },
   {
     "id": "ITEM_000270",
@@ -151,9 +151,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "回轉石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Da xoay",
+    "abbrev": "DX",
+    "status": "done"
   },
   {
     "id": "ITEM_0002A4",
@@ -163,9 +163,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "還魂丹",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hoan hon",
+    "abbrev": "HH",
+    "status": "done"
   },
   {
     "id": "ITEM_0002D8",
@@ -175,9 +175,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "水果酒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ruou trai",
+    "abbrev": "RT",
+    "status": "done"
   },
   {
     "id": "ITEM_00030C",
@@ -187,9 +187,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "榮耀之酒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ruou vinh quang",
+    "abbrev": "VQ",
+    "status": "done"
   },
   {
     "id": "ITEM_000340",
@@ -199,9 +199,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "慈愛之酒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ruou tu bi",
+    "abbrev": "TB",
+    "status": "done"
   },
   {
     "id": "ITEM_000374",
@@ -211,9 +211,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "生命之泉",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Suoi song",
+    "abbrev": "SS",
+    "status": "done"
   },
   {
     "id": "ITEM_0003A8",
@@ -223,9 +223,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "勇氣之水",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nuoc dung cam",
+    "abbrev": "DC",
+    "status": "done"
   },
   {
     "id": "ITEM_0003DC",
@@ -235,9 +235,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "力量的起司",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Pho mai suc manh",
+    "abbrev": "PM",
+    "status": "done"
   },
   {
     "id": "ITEM_000410",
@@ -247,9 +247,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "荒鷲之肉",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thit dieu",
+    "abbrev": "TD",
+    "status": "done"
   },
   {
     "id": "ITEM_000444",
@@ -259,9 +259,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "智慧的果實",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Qua tri tue",
+    "abbrev": "TT",
+    "status": "done"
   },
   {
     "id": "ITEM_000478",
@@ -271,9 +271,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "神秘的咖啡",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ca phe bi an",
+    "abbrev": "CP",
+    "status": "done"
   },
   {
     "id": "ITEM_0004AC",
@@ -283,9 +283,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "藍色檸檬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chanh xanh",
+    "abbrev": "CX",
+    "status": "done"
   },
   {
     "id": "ITEM_0004E0",
@@ -295,9 +295,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "鎮靜之煙草",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuoc la binh tinh",
+    "abbrev": "TL",
+    "status": "done"
   },
   {
     "id": "ITEM_000514",
@@ -307,9 +307,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "女神之酒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ruou nu than",
+    "abbrev": "NT",
+    "status": "done"
   },
   {
     "id": "ITEM_000548",
@@ -319,9 +319,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "幸運之酒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ruou may man",
+    "abbrev": "MM",
+    "status": "done"
   },
   {
     "id": "ITEM_00057C",
@@ -331,9 +331,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "回復系物品１",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Do hoi phuc 1",
+    "abbrev": "HP 1",
+    "status": "done"
   },
   {
     "id": "ITEM_0005B0",
@@ -343,9 +343,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "回復系物品２",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Do hoi phuc 2",
+    "abbrev": "HP 2",
+    "status": "done"
   },
   {
     "id": "ITEM_0005E4",
@@ -355,9 +355,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "回復系物品３",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Do hoi phuc 3",
+    "abbrev": "HP 3",
+    "status": "done"
   },
   {
     "id": "ITEM_000618",
@@ -367,9 +367,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "聖水",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nuoc thanh",
+    "abbrev": "NT",
+    "status": "done"
   },
   {
     "id": "ITEM_00064C",
@@ -379,9 +379,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "十字架",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thap tu",
+    "abbrev": "TT",
+    "status": "done"
   },
   {
     "id": "ITEM_000680",
@@ -391,9 +391,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "毒針",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kim doc",
+    "abbrev": "KD",
+    "status": "done"
   },
   {
     "id": "ITEM_0006B4",
@@ -403,9 +403,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "痲痺針",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kim te",
+    "abbrev": "KT",
+    "status": "done"
   },
   {
     "id": "ITEM_0006E8",
@@ -415,9 +415,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "曼狄沙之眼",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mat Medusa",
+    "abbrev": "Medusa",
+    "status": "done"
   },
   {
     "id": "ITEM_00071C",
@@ -427,9 +427,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "煙玉",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cau khoi",
+    "abbrev": "CK",
+    "status": "done"
   },
   {
     "id": "ITEM_000750",
@@ -439,9 +439,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "火炎草",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Co lua",
+    "abbrev": "CL",
+    "status": "done"
   },
   {
     "id": "ITEM_000784",
@@ -451,9 +451,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "凍結樹",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cay bang",
+    "abbrev": "CB",
+    "status": "done"
   },
   {
     "id": "ITEM_0007B8",
@@ -463,9 +463,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "赤焰明鏡",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Guong hoa",
+    "abbrev": "GH",
+    "status": "done"
   },
   {
     "id": "ITEM_0007EC",
@@ -475,9 +475,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神聖明鏡",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Guong than",
+    "abbrev": "GT",
+    "status": "done"
   },
   {
     "id": "ITEM_000820",
@@ -487,9 +487,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "幽藍明鏡",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Guong xanh",
+    "abbrev": "GX",
+    "status": "done"
   },
   {
     "id": "ITEM_000854",
@@ -499,9 +499,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗明鏡",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Guong toi",
+    "abbrev": "GToi",
+    "status": "done"
   },
   {
     "id": "ITEM_000888",
@@ -511,9 +511,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火龍之牙",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rang hoa long",
+    "abbrev": "RH",
+    "status": "done"
   },
   {
     "id": "ITEM_0008BC",
@@ -523,9 +523,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "冰龍之爪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuot bang long",
+    "abbrev": "VB",
+    "status": "done"
   },
   {
     "id": "ITEM_0008F0",
@@ -535,9 +535,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "白龍之鱗",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vay long trang",
+    "abbrev": "VT",
+    "status": "done"
   },
   {
     "id": "ITEM_000924",
@@ -547,9 +547,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "邪龍之魂",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hon ac long",
+    "abbrev": "HAL",
+    "status": "done"
   },
   {
     "id": "ITEM_000958",
@@ -559,9 +559,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "肉乾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thit kho",
+    "abbrev": "TK",
+    "status": "done"
   },
   {
     "id": "ITEM_00098C",
@@ -571,9 +571,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "封魔人形",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bup be phong ma",
+    "abbrev": "BB",
+    "status": "done"
   },
   {
     "id": "ITEM_0009C0",
@@ -583,9 +583,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "妖魔石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Da yeu",
+    "abbrev": "DY",
+    "status": "done"
   },
   {
     "id": "ITEM_0009F4",
@@ -595,9 +595,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "紅寶石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ruby do",
+    "abbrev": "RD",
+    "status": "done"
   },
   {
     "id": "ITEM_000A28",
@@ -607,9 +607,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "翠玉",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ngoc luc",
+    "abbrev": "NL",
+    "status": "done"
   },
   {
     "id": "ITEM_000A5C",
@@ -619,9 +619,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "藍寶石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Sapphire",
+    "abbrev": "Sapp",
+    "status": "done"
   },
   {
     "id": "ITEM_000A90",
@@ -631,9 +631,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "黃寶石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Topaz",
+    "abbrev": "Topa",
+    "status": "done"
   },
   {
     "id": "ITEM_000AC4",
@@ -643,9 +643,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "貓眼石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mat meo",
+    "abbrev": "MM",
+    "status": "done"
   },
   {
     "id": "ITEM_000AF8",
@@ -655,9 +655,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "黑寶石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ngoc den",
+    "abbrev": "ND",
+    "status": "done"
   },
   {
     "id": "ITEM_000B2C",
@@ -667,9 +667,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "黑水晶",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuy tinh den",
+    "abbrev": "TTD",
+    "status": "done"
   },
   {
     "id": "ITEM_000B60",
@@ -679,9 +679,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "紅水晶",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuy tinh do",
+    "abbrev": "TTD",
+    "status": "done"
   },
   {
     "id": "ITEM_000B94",
@@ -691,9 +691,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "阿達曼磁鐵",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Sat Adamant",
+    "abbrev": "Adam",
+    "status": "done"
   },
   {
     "id": "ITEM_000BC8",
@@ -703,9 +703,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "血石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Da mau",
+    "abbrev": "DM",
+    "status": "done"
   },
   {
     "id": "ITEM_000BFC",
@@ -715,9 +715,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "精靈的魔石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Da ma tinh linh",
+    "abbrev": "DTL",
+    "status": "done"
   },
   {
     "id": "ITEM_000C30",
@@ -727,9 +727,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雷龍之牙",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rang set long",
+    "abbrev": "RS",
+    "status": "done"
   },
   {
     "id": "ITEM_000C64",
@@ -739,9 +739,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "奧琳礦石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Da Orin",
+    "abbrev": "Orin",
+    "status": "done"
   },
   {
     "id": "ITEM_000C98",
@@ -751,9 +751,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "芙雷亞魔石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Da Freya",
+    "abbrev": "Freya",
+    "status": "done"
   },
   {
     "id": "ITEM_000CCC",
@@ -763,9 +763,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "飛行石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Da bay",
+    "abbrev": "DB",
+    "status": "done"
   },
   {
     "id": "ITEM_000D00",
@@ -775,9 +775,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "牙龍之骨",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Xuong ran long",
+    "abbrev": "XR",
+    "status": "done"
   },
   {
     "id": "ITEM_000D34",
@@ -787,9 +787,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "冰魔石",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Da bang ma",
+    "abbrev": "DBM",
+    "status": "done"
   },
   {
     "id": "ITEM_000D68",
@@ -799,9 +799,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "法諾金幣",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vang Phano",
+    "abbrev": "Phano",
+    "status": "done"
   },
   {
     "id": "ITEM_000D9C",
@@ -811,9 +811,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "布莉金幣",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vang Buri",
+    "abbrev": "Buri",
+    "status": "done"
   },
   {
     "id": "ITEM_000DD0",
@@ -823,9 +823,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "葛富金幣",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vang Gofu",
+    "abbrev": "Gofu",
+    "status": "done"
   },
   {
     "id": "ITEM_000E04",
@@ -835,9 +835,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "路布利武的酒杯",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Coc Rubliwu",
+    "abbrev": "Coc R",
+    "status": "done"
   },
   {
     "id": "ITEM_000E38",
@@ -847,9 +847,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "匕首",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao gam",
+    "abbrev": "DG",
+    "status": "done"
   },
   {
     "id": "ITEM_000E6C",
@@ -859,9 +859,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan",
+    "abbrev": "KN",
+    "status": "done"
   },
   {
     "id": "ITEM_000EA0",
@@ -871,9 +871,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "剋風短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan khep gio",
+    "abbrev": "KNG",
+    "status": "done"
   },
   {
     "id": "ITEM_000ED4",
@@ -883,9 +883,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "霹靂短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan set",
+    "abbrev": "KNS",
+    "status": "done"
   },
   {
     "id": "ITEM_000F08",
@@ -895,9 +895,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "虛幻短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan ao",
+    "abbrev": "KNA",
+    "status": "done"
   },
   {
     "id": "ITEM_000F3C",
@@ -907,9 +907,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "閃光匕首",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao sang",
+    "abbrev": "DS",
+    "status": "done"
   },
   {
     "id": "ITEM_000F70",
@@ -919,9 +919,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋小刀",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao van",
+    "abbrev": "DV",
+    "status": "done"
   },
   {
     "id": "ITEM_000FA4",
@@ -931,9 +931,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan van",
+    "abbrev": "KNV",
+    "status": "done"
   },
   {
     "id": "ITEM_000FD8",
@@ -943,9 +943,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan phep",
+    "abbrev": "KNP",
+    "status": "done"
   },
   {
     "id": "ITEM_00100C",
@@ -955,9 +955,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "祈禱短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan cau nguyen",
+    "abbrev": "KNC",
+    "status": "done"
   },
   {
     "id": "ITEM_001040",
@@ -967,9 +967,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "寒霜短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan bang",
+    "abbrev": "KNB",
+    "status": "done"
   },
   {
     "id": "ITEM_001074",
@@ -979,9 +979,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "斷魂短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan doat hon",
+    "abbrev": "KND",
+    "status": "done"
   },
   {
     "id": "ITEM_0010A8",
@@ -991,9 +991,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖者小刀",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao thanh gia",
+    "abbrev": "DTG",
+    "status": "done"
   },
   {
     "id": "ITEM_0010DC",
@@ -1003,9 +1003,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "惡靈短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan ac",
+    "abbrev": "KNAc",
+    "status": "done"
   },
   {
     "id": "ITEM_001110",
@@ -1015,9 +1015,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "疾風小刀",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao gio",
+    "abbrev": "DGio",
+    "status": "done"
   },
   {
     "id": "ITEM_001144",
@@ -1027,9 +1027,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "精靈小刀",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao tinh linh",
+    "abbrev": "DTL",
+    "status": "done"
   },
   {
     "id": "ITEM_001178",
@@ -1039,9 +1039,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "刺客短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan sat thu",
+    "abbrev": "KNST",
+    "status": "done"
   },
   {
     "id": "ITEM_0011AC",
@@ -1051,9 +1051,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "格鬥短劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan dau",
+    "abbrev": "KND",
+    "status": "done"
   },
   {
     "id": "ITEM_0011E0",
@@ -1063,9 +1063,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火雲匕首",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao hoa may",
+    "abbrev": "DHM",
+    "status": "done"
   },
   {
     "id": "ITEM_001214",
@@ -1075,9 +1075,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖雷短刀",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao set thanh",
+    "abbrev": "DST",
+    "status": "done"
   },
   {
     "id": "ITEM_001248",
@@ -1087,9 +1087,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "強風匕首",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao gio manh",
+    "abbrev": "DGM",
+    "status": "done"
   },
   {
     "id": "ITEM_00127C",
@@ -1099,9 +1099,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "靈魂匕首",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao linh hon",
+    "abbrev": "DLH",
+    "status": "done"
   },
   {
     "id": "ITEM_0012B0",
@@ -1111,9 +1111,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雷電小刀",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao set",
+    "abbrev": "DS",
+    "status": "done"
   },
   {
     "id": "ITEM_0012E4",
@@ -1123,9 +1123,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "妖刀",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao yeu",
+    "abbrev": "DY",
+    "status": "done"
   },
   {
     "id": "ITEM_001318",
@@ -1135,9 +1135,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "修羅小刀",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dao tu la",
+    "abbrev": "DTLa",
+    "status": "done"
   },
   {
     "id": "ITEM_00134C",
@@ -1147,9 +1147,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "未設定小劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ngan chua dat",
+    "abbrev": "KNCD",
+    "status": "done"
   },
   {
     "id": "ITEM_001450",
@@ -1159,9 +1159,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem dai",
+    "abbrev": "KD",
+    "status": "done"
   },
   {
     "id": "ITEM_001484",
@@ -1171,9 +1171,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "萷鐵劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem sat",
+    "abbrev": "KS",
+    "status": "done"
   },
   {
     "id": "ITEM_0014B8",
@@ -1183,9 +1183,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "十字聖劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem thanh thap tu",
+    "abbrev": "KTT",
+    "status": "done"
   },
   {
     "id": "ITEM_0014EC",
@@ -1195,9 +1195,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "血腥長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem mau",
+    "abbrev": "KM",
+    "status": "done"
   },
   {
     "id": "ITEM_001520",
@@ -1207,9 +1207,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "索魂劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem doat hon",
+    "abbrev": "KDH",
+    "status": "done"
   },
   {
     "id": "ITEM_001554",
@@ -1219,9 +1219,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "夢幻之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem mo",
+    "abbrev": "KM",
+    "status": "done"
   },
   {
     "id": "ITEM_001588",
@@ -1231,9 +1231,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "虛偽長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem gia",
+    "abbrev": "KG",
+    "status": "done"
   },
   {
     "id": "ITEM_0015BC",
@@ -1243,9 +1243,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "微波長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem song",
+    "abbrev": "KS",
+    "status": "done"
   },
   {
     "id": "ITEM_0015F0",
@@ -1255,9 +1255,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "巨靈之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem cu",
+    "abbrev": "KC",
+    "status": "done"
   },
   {
     "id": "ITEM_001624",
@@ -1267,9 +1267,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem dai van",
+    "abbrev": "KDV",
+    "status": "done"
   },
   {
     "id": "ITEM_001658",
@@ -1279,9 +1279,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem dai phep",
+    "abbrev": "KDP",
+    "status": "done"
   },
   {
     "id": "ITEM_00168C",
@@ -1291,9 +1291,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "惡靈長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem dai ac",
+    "abbrev": "KDA",
+    "status": "done"
   },
   {
     "id": "ITEM_0016C0",
@@ -1303,9 +1303,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "榮譽之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem vinh du",
+    "abbrev": "KVD",
+    "status": "done"
   },
   {
     "id": "ITEM_0016F4",
@@ -1315,9 +1315,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "破冰長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem pha bang",
+    "abbrev": "KPB",
+    "status": "done"
   },
   {
     "id": "ITEM_001728",
@@ -1327,9 +1327,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "斷魂長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem doat hon",
+    "abbrev": "KDH",
+    "status": "done"
   },
   {
     "id": "ITEM_00175C",
@@ -1339,9 +1339,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "韌銳之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem sac ben",
+    "abbrev": "KSB",
+    "status": "done"
   },
   {
     "id": "ITEM_001790",
@@ -1351,9 +1351,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "蓋亞之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem Gaya",
+    "abbrev": "Gaya",
+    "status": "done"
   },
   {
     "id": "ITEM_0017C4",
@@ -1363,9 +1363,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "野室之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem Yashi",
+    "abbrev": "Yashi",
+    "status": "done"
   },
   {
     "id": "ITEM_0017F8",
@@ -1375,9 +1375,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "巨神之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem than",
+    "abbrev": "KThan",
+    "status": "done"
   },
   {
     "id": "ITEM_00182C",
@@ -1387,9 +1387,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "冥界之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem minh gioi",
+    "abbrev": "KMG",
+    "status": "done"
   },
   {
     "id": "ITEM_001860",
@@ -1399,9 +1399,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "巨人之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem khong lo",
+    "abbrev": "KKL",
+    "status": "done"
   },
   {
     "id": "ITEM_001894",
@@ -1411,9 +1411,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "斬龍之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem diet long",
+    "abbrev": "KDL",
+    "status": "done"
   },
   {
     "id": "ITEM_0018C8",
@@ -1423,9 +1423,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "艾格斯之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem Aegis",
+    "abbrev": "Aegis",
+    "status": "done"
   },
   {
     "id": "ITEM_0018FC",
@@ -1435,9 +1435,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "斬冰長劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem diet bang",
+    "abbrev": "KDB",
+    "status": "done"
   },
   {
     "id": "ITEM_001930",
@@ -1447,9 +1447,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "渥里之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem Wori",
+    "abbrev": "Wori",
+    "status": "done"
   },
   {
     "id": "ITEM_001964",
@@ -1459,9 +1459,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖女之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem thanh nu",
+    "abbrev": "KTN",
+    "status": "done"
   },
   {
     "id": "ITEM_001998",
@@ -1471,9 +1471,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火龍之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem hoa long",
+    "abbrev": "KHL",
+    "status": "done"
   },
   {
     "id": "ITEM_0019CC",
@@ -1483,9 +1483,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雙翼之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem doi canh",
+    "abbrev": "KDC",
+    "status": "done"
   },
   {
     "id": "ITEM_001A00",
@@ -1495,9 +1495,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "冰氣之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem bang khi",
+    "abbrev": "KBK",
+    "status": "done"
   },
   {
     "id": "ITEM_001A34",
@@ -1507,9 +1507,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "貝司塔之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem Besta",
+    "abbrev": "Besta",
+    "status": "done"
   },
   {
     "id": "ITEM_001A68",
@@ -1519,9 +1519,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "路基得的斧頭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua dao Lucifer",
+    "abbrev": "Lucifer",
+    "status": "done"
   },
   {
     "id": "ITEM_001A9C",
@@ -1531,9 +1531,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "十字斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua thap tu",
+    "abbrev": "RTT",
+    "status": "done"
   },
   {
     "id": "ITEM_001AD0",
@@ -1543,9 +1543,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "終極戰斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua chien cuc",
+    "abbrev": "RCC",
+    "status": "done"
   },
   {
     "id": "ITEM_001B04",
@@ -1555,9 +1555,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "王者之鎚",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bua vua",
+    "abbrev": "BV",
+    "status": "done"
   },
   {
     "id": "ITEM_001B38",
@@ -1567,9 +1567,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "銀狼之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua soi bac",
+    "abbrev": "RSB",
+    "status": "done"
   },
   {
     "id": "ITEM_001B6C",
@@ -1579,9 +1579,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "巴特爾之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua Bator",
+    "abbrev": "Bator",
+    "status": "done"
   },
   {
     "id": "ITEM_001BA0",
@@ -1591,9 +1591,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "巨靈之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua cu",
+    "abbrev": "RC",
+    "status": "done"
   },
   {
     "id": "ITEM_001BD4",
@@ -1603,9 +1603,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua van",
+    "abbrev": "RV",
+    "status": "done"
   },
   {
     "id": "ITEM_001C08",
@@ -1615,9 +1615,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "名匠之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua danh tieng",
+    "abbrev": "RDT",
+    "status": "done"
   },
   {
     "id": "ITEM_001C3C",
@@ -1627,9 +1627,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "榮譽之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua vinh du",
+    "abbrev": "RVD",
+    "status": "done"
   },
   {
     "id": "ITEM_001C70",
@@ -1639,9 +1639,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗之槌",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bua toi",
+    "abbrev": "BT",
+    "status": "done"
   },
   {
     "id": "ITEM_001CA4",
@@ -1651,9 +1651,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "惡靈之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua ac",
+    "abbrev": "RA",
+    "status": "done"
   },
   {
     "id": "ITEM_001CD8",
@@ -1663,9 +1663,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神聖之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua than",
+    "abbrev": "RThan",
+    "status": "done"
   },
   {
     "id": "ITEM_001D0C",
@@ -1675,9 +1675,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "米羅塔之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua Mirolta",
+    "abbrev": "Mirolta",
+    "status": "done"
   },
   {
     "id": "ITEM_001D40",
@@ -1687,9 +1687,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "戰神之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua chien than",
+    "abbrev": "RCT",
+    "status": "done"
   },
   {
     "id": "ITEM_001D74",
@@ -1699,9 +1699,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "寒冰之鎚",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bua bang",
+    "abbrev": "BB",
+    "status": "done"
   },
   {
     "id": "ITEM_001DA8",
@@ -1711,9 +1711,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "光明之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua sang",
+    "abbrev": "RSang",
+    "status": "done"
   },
   {
     "id": "ITEM_001E10",
@@ -1723,9 +1723,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "帕魯之斧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Rua Paru",
+    "abbrev": "Paru",
+    "status": "done"
   },
   {
     "id": "ITEM_001E44",
@@ -1735,9 +1735,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "多爾之鎚",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bua Dor",
+    "abbrev": "Dor",
+    "status": "done"
   },
   {
     "id": "ITEM_001E78",
@@ -1747,9 +1747,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "射擊槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Sung ban",
+    "abbrev": "SB",
+    "status": "done"
   },
   {
     "id": "ITEM_001EAC",
@@ -1759,9 +1759,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "長槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong dai",
+    "abbrev": "TD",
+    "status": "done"
   },
   {
     "id": "ITEM_001EE0",
@@ -1771,9 +1771,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "銀槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong bac",
+    "abbrev": "TB",
+    "status": "done"
   },
   {
     "id": "ITEM_001F14",
@@ -1783,9 +1783,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "突擊槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong dot kich",
+    "abbrev": "TDK",
+    "status": "done"
   },
   {
     "id": "ITEM_001F48",
@@ -1795,9 +1795,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "爆擊槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong bao kich",
+    "abbrev": "TBK",
+    "status": "done"
   },
   {
     "id": "ITEM_001F7C",
@@ -1807,9 +1807,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "赫魯之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong Heru",
+    "abbrev": "Heru",
+    "status": "done"
   },
   {
     "id": "ITEM_001FB0",
@@ -1819,9 +1819,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong van",
+    "abbrev": "TV",
+    "status": "done"
   },
   {
     "id": "ITEM_001FE4",
@@ -1831,9 +1831,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋刺槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong dam van",
+    "abbrev": "TDV",
+    "status": "done"
   },
   {
     "id": "ITEM_002018",
@@ -1843,9 +1843,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "名匠之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong danh tieng",
+    "abbrev": "TDT",
+    "status": "done"
   },
   {
     "id": "ITEM_00204C",
@@ -1855,9 +1855,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雷電之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong set",
+    "abbrev": "TS",
+    "status": "done"
   },
   {
     "id": "ITEM_002080",
@@ -1867,9 +1867,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "極殺之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong diet",
+    "abbrev": "TDiet",
+    "status": "done"
   },
   {
     "id": "ITEM_0020B4",
@@ -1879,9 +1879,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神聖之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong than",
+    "abbrev": "TThan",
+    "status": "done"
   },
   {
     "id": "ITEM_0020E8",
@@ -1891,9 +1891,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "惡靈之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong ac",
+    "abbrev": "TA",
+    "status": "done"
   },
   {
     "id": "ITEM_00211C",
@@ -1903,9 +1903,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "正義之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong cong ly",
+    "abbrev": "TCL",
+    "status": "done"
   },
   {
     "id": "ITEM_002150",
@@ -1915,9 +1915,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "三叉戰戟",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem ba nga",
+    "abbrev": "KBN",
+    "status": "done"
   },
   {
     "id": "ITEM_002184",
@@ -1927,9 +1927,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "光明聖槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong thanh",
+    "abbrev": "TThanh",
+    "status": "done"
   },
   {
     "id": "ITEM_0021B8",
@@ -1939,9 +1939,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神龍戰槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong than long",
+    "abbrev": "TTL",
+    "status": "done"
   },
   {
     "id": "ITEM_0021EC",
@@ -1951,9 +1951,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "海神戰戟",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem hai than",
+    "abbrev": "KHT",
+    "status": "done"
   },
   {
     "id": "ITEM_002220",
@@ -1963,9 +1963,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雷恩之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong Rein",
+    "abbrev": "Rein",
+    "status": "done"
   },
   {
     "id": "ITEM_002254",
@@ -1975,9 +1975,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "戰神之槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong chien than",
+    "abbrev": "TCT",
+    "status": "done"
   },
   {
     "id": "ITEM_002288",
@@ -1987,9 +1987,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "長弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung dai",
+    "abbrev": "CD",
+    "status": "done"
   },
   {
     "id": "ITEM_0022BC",
@@ -1999,9 +1999,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "虎弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung ho",
+    "abbrev": "CH",
+    "status": "done"
   },
   {
     "id": "ITEM_0022F0",
@@ -2011,9 +2011,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "獵弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung san",
+    "abbrev": "CS",
+    "status": "done"
   },
   {
     "id": "ITEM_002324",
@@ -2023,9 +2023,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "十字弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nao cung",
+    "abbrev": "NC",
+    "status": "done"
   },
   {
     "id": "ITEM_002358",
@@ -2035,9 +2035,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "克雷沙弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung Kresha",
+    "abbrev": "Kresha",
+    "status": "done"
   },
   {
     "id": "ITEM_00238C",
@@ -2047,9 +2047,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "變速弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung toc do",
+    "abbrev": "CTD",
+    "status": "done"
   },
   {
     "id": "ITEM_0023C0",
@@ -2059,9 +2059,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "殺手弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung sat thu",
+    "abbrev": "CST",
+    "status": "done"
   },
   {
     "id": "ITEM_0023F4",
@@ -2071,9 +2071,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung van",
+    "abbrev": "CV",
+    "status": "done"
   },
   {
     "id": "ITEM_002428",
@@ -2083,9 +2083,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung phep",
+    "abbrev": "CP",
+    "status": "done"
   },
   {
     "id": "ITEM_00245C",
@@ -2095,9 +2095,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "裂空之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung xe khong",
+    "abbrev": "CXK",
+    "status": "done"
   },
   {
     "id": "ITEM_002490",
@@ -2107,9 +2107,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "紫炎之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung lua tim",
+    "abbrev": "CLT",
+    "status": "done"
   },
   {
     "id": "ITEM_0024C4",
@@ -2119,9 +2119,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神秘之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung bi an",
+    "abbrev": "CBA",
+    "status": "done"
   },
   {
     "id": "ITEM_0024F8",
@@ -2131,9 +2131,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "寒冰之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung bang",
+    "abbrev": "CB",
+    "status": "done"
   },
   {
     "id": "ITEM_00252C",
@@ -2143,9 +2143,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "天使之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung thien than",
+    "abbrev": "CTT",
+    "status": "done"
   },
   {
     "id": "ITEM_002560",
@@ -2155,9 +2155,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung toi",
+    "abbrev": "CToi",
+    "status": "done"
   },
   {
     "id": "ITEM_002594",
@@ -2167,9 +2167,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雷神之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung set",
+    "abbrev": "CSet",
+    "status": "done"
   },
   {
     "id": "ITEM_0025C8",
@@ -2179,9 +2179,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "女神之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung nu than",
+    "abbrev": "CNT",
+    "status": "done"
   },
   {
     "id": "ITEM_0025FC",
@@ -2191,9 +2191,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火神之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung hoa than",
+    "abbrev": "CHT",
+    "status": "done"
   },
   {
     "id": "ITEM_002630",
@@ -2203,9 +2203,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔神之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung ma than",
+    "abbrev": "CMT",
+    "status": "done"
   },
   {
     "id": "ITEM_002664",
@@ -2215,9 +2215,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "太陽神之弓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung mat troi",
+    "abbrev": "CMTroi",
+    "status": "done"
   },
   {
     "id": "ITEM_002698",
@@ -2227,9 +2227,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "皮革拳套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang da",
+    "abbrev": "GD",
+    "status": "done"
   },
   {
     "id": "ITEM_0026CC",
@@ -2239,9 +2239,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "關節護套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang khop",
+    "abbrev": "GK",
+    "status": "done"
   },
   {
     "id": "ITEM_002700",
@@ -2251,9 +2251,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "鐵拳套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang sat",
+    "abbrev": "GS",
+    "status": "done"
   },
   {
     "id": "ITEM_002734",
@@ -2263,9 +2263,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "連環拳套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang lien",
+    "abbrev": "GL",
+    "status": "done"
   },
   {
     "id": "ITEM_002768",
@@ -2275,9 +2275,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金屬拳套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang kim loai",
+    "abbrev": "GKL",
+    "status": "done"
   },
   {
     "id": "ITEM_00279C",
@@ -2287,9 +2287,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "守衛拳套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang ve binh",
+    "abbrev": "GVB",
+    "status": "done"
   },
   {
     "id": "ITEM_0027D0",
@@ -2299,9 +2299,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "防禦拳套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang phong thu",
+    "abbrev": "GPT",
+    "status": "done"
   },
   {
     "id": "ITEM_002804",
@@ -2311,9 +2311,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "龍拳套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang long",
+    "abbrev": "G.lo",
+    "status": "done"
   },
   {
     "id": "ITEM_002838",
@@ -2323,9 +2323,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "怒號拳套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang gao",
+    "abbrev": "GG",
+    "status": "done"
   },
   {
     "id": "ITEM_00286C",
@@ -2335,9 +2335,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "貓拳套",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Gang meo",
+    "abbrev": "GM",
+    "status": "done"
   },
   {
     "id": "ITEM_0028A0",
@@ -2347,9 +2347,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "皮革之冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mu da",
+    "abbrev": "MD",
+    "status": "done"
   },
   {
     "id": "ITEM_0028D4",
@@ -2359,9 +2359,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "頭巾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khan",
+    "abbrev": "K",
+    "status": "done"
   },
   {
     "id": "ITEM_002908",
@@ -2371,9 +2371,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "皮革頭盔",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mu da",
+    "abbrev": "MD",
+    "status": "done"
   },
   {
     "id": "ITEM_00293C",
@@ -2383,9 +2383,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "皇家之冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien",
+    "abbrev": "VM",
+    "status": "done"
   },
   {
     "id": "ITEM_002970",
@@ -2395,9 +2395,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "披星之冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien sao",
+    "abbrev": "VMS",
+    "status": "done"
   },
   {
     "id": "ITEM_0029A4",
@@ -2407,9 +2407,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "水晶之冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien thuy tinh",
+    "abbrev": "VMTT",
+    "status": "done"
   },
   {
     "id": "ITEM_0029D8",
@@ -2419,9 +2419,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "富林頭盔",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mu Furin",
+    "abbrev": "Furin",
+    "status": "done"
   },
   {
     "id": "ITEM_002A0C",
@@ -2431,9 +2431,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋神冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien van",
+    "abbrev": "VMV",
+    "status": "done"
   },
   {
     "id": "ITEM_002A40",
@@ -2443,9 +2443,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋頭盔",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mu van",
+    "abbrev": "MV",
+    "status": "done"
   },
   {
     "id": "ITEM_002A74",
@@ -2455,9 +2455,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "旋風紅巾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khan do xoay",
+    "abbrev": "KDX",
+    "status": "done"
   },
   {
     "id": "ITEM_002AA8",
@@ -2467,9 +2467,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法頭巾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khan phep",
+    "abbrev": "KP",
+    "status": "done"
   },
   {
     "id": "ITEM_002ADC",
@@ -2479,9 +2479,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法神冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien phep",
+    "abbrev": "VMP",
+    "status": "done"
   },
   {
     "id": "ITEM_002B10",
@@ -2491,9 +2491,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔咒神冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien chu",
+    "abbrev": "VMC",
+    "status": "done"
   },
   {
     "id": "ITEM_002B44",
@@ -2503,9 +2503,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖者頭盔",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mu thanh gia",
+    "abbrev": "MTG",
+    "status": "done"
   },
   {
     "id": "ITEM_002B78",
@@ -2515,9 +2515,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "惡靈頭盔",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mu ac",
+    "abbrev": "MA",
+    "status": "done"
   },
   {
     "id": "ITEM_002BAC",
@@ -2527,9 +2527,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "賢者神冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien hien gia",
+    "abbrev": "VMHG",
+    "status": "done"
   },
   {
     "id": "ITEM_002BE0",
@@ -2539,9 +2539,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖者神冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien thanh",
+    "abbrev": "VMT",
+    "status": "done"
   },
   {
     "id": "ITEM_002C14",
@@ -2551,9 +2551,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "野室神冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien Yashi",
+    "abbrev": "VMY",
+    "status": "done"
   },
   {
     "id": "ITEM_002C48",
@@ -2563,9 +2563,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "降龍神冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien ha long",
+    "abbrev": "VMHL",
+    "status": "done"
   },
   {
     "id": "ITEM_002C7C",
@@ -2575,9 +2575,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "玄天神冠",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuong mien Huyen Thien",
+    "abbrev": "VMHT",
+    "status": "done"
   },
   {
     "id": "ITEM_002CB0",
@@ -2587,9 +2587,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "長袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao dai",
+    "abbrev": "AD",
+    "status": "done"
   },
   {
     "id": "ITEM_002CE4",
@@ -2599,9 +2599,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "皮革護甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap da",
+    "abbrev": "GD",
+    "status": "done"
   },
   {
     "id": "ITEM_002D18",
@@ -2611,9 +2611,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "凡人之鎧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap pham nhan",
+    "abbrev": "GPN",
+    "status": "done"
   },
   {
     "id": "ITEM_002D4C",
@@ -2623,9 +2623,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "守護之鎧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap ho menh",
+    "abbrev": "GHM",
+    "status": "done"
   },
   {
     "id": "ITEM_002D80",
@@ -2635,9 +2635,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "武士盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap vo si",
+    "abbrev": "GVS",
+    "status": "done"
   },
   {
     "id": "ITEM_002DB4",
@@ -2647,9 +2647,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "暗夜護甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap dem toi",
+    "abbrev": "GDT",
+    "status": "done"
   },
   {
     "id": "ITEM_002DE8",
@@ -2659,9 +2659,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "皮革戰衣",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao da chien",
+    "abbrev": "ADC",
+    "status": "done"
   },
   {
     "id": "ITEM_002E1C",
@@ -2671,9 +2671,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "皮革披風",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao choang da",
+    "abbrev": "ACD",
+    "status": "done"
   },
   {
     "id": "ITEM_002E50",
@@ -2683,9 +2683,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金鋼護甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap thep",
+    "abbrev": "GT",
+    "status": "done"
   },
   {
     "id": "ITEM_002E84",
@@ -2695,9 +2695,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "金紋鎧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap van",
+    "abbrev": "GV",
+    "status": "done"
   },
   {
     "id": "ITEM_002EB8",
@@ -2707,9 +2707,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋戰衣",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao chien van",
+    "abbrev": "ACV",
+    "status": "done"
   },
   {
     "id": "ITEM_002EEC",
@@ -2719,9 +2719,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法長袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao phep",
+    "abbrev": "AP",
+    "status": "done"
   },
   {
     "id": "ITEM_002F20",
@@ -2731,9 +2731,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法之鎧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap phep",
+    "abbrev": "GP",
+    "status": "done"
   },
   {
     "id": "ITEM_002F54",
@@ -2743,9 +2743,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "惡靈之鎧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap ac",
+    "abbrev": "GA",
+    "status": "done"
   },
   {
     "id": "ITEM_002F88",
@@ -2755,9 +2755,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "戰神盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap chien than",
+    "abbrev": "GCT",
+    "status": "done"
   },
   {
     "id": "ITEM_002FBC",
@@ -2767,9 +2767,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法戰衣",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao chien phep",
+    "abbrev": "ACP",
+    "status": "done"
   },
   {
     "id": "ITEM_002FF0",
@@ -2779,9 +2779,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "幽靈盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap ma",
+    "abbrev": "GM",
+    "status": "done"
   },
   {
     "id": "ITEM_003024",
@@ -2791,9 +2791,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "守護長袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao ho menh",
+    "abbrev": "AHM",
+    "status": "done"
   },
   {
     "id": "ITEM_003058",
@@ -2803,9 +2803,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魅惑長袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao me hoac",
+    "abbrev": "AMH",
+    "status": "done"
   },
   {
     "id": "ITEM_00308C",
@@ -2815,9 +2815,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "疾風長袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao gio",
+    "abbrev": "AG",
+    "status": "done"
   },
   {
     "id": "ITEM_0030C0",
@@ -2827,9 +2827,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神秘長袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao bi an",
+    "abbrev": "ABA",
+    "status": "done"
   },
   {
     "id": "ITEM_0030F4",
@@ -2839,9 +2839,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖光長袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao thanh quang",
+    "abbrev": "ATQ",
+    "status": "done"
   },
   {
     "id": "ITEM_003128",
@@ -2851,9 +2851,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "風雲鎧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap gio may",
+    "abbrev": "GGM",
+    "status": "done"
   },
   {
     "id": "ITEM_00315C",
@@ -2863,9 +2863,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "龍之鎧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap long",
+    "abbrev": "GL",
+    "status": "done"
   },
   {
     "id": "ITEM_003190",
@@ -2875,9 +2875,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "聖騎士之鎧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap ky si thanh",
+    "abbrev": "GKST",
+    "status": "done"
   },
   {
     "id": "ITEM_0031C4",
@@ -2887,9 +2887,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "幸運之鎧",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap may man",
+    "abbrev": "GMM",
+    "status": "done"
   },
   {
     "id": "ITEM_0031F8",
@@ -2899,9 +2899,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "射手護甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap xa thu",
+    "abbrev": "GXT",
+    "status": "done"
   },
   {
     "id": "ITEM_00322C",
@@ -2911,9 +2911,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神秘盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap bi an",
+    "abbrev": "GBA",
+    "status": "done"
   },
   {
     "id": "ITEM_003260",
@@ -2923,9 +2923,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖者戰衣",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao chien thanh",
+    "abbrev": "ACT",
+    "status": "done"
   },
   {
     "id": "ITEM_003294",
@@ -2935,9 +2935,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "野室盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap Yashi",
+    "abbrev": "GY",
+    "status": "done"
   },
   {
     "id": "ITEM_0032C8",
@@ -2947,9 +2947,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "鬥神盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap dau than",
+    "abbrev": "GDT",
+    "status": "done"
   },
   {
     "id": "ITEM_0032FC",
@@ -2959,9 +2959,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔神盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap ma than",
+    "abbrev": "GMT",
+    "status": "done"
   },
   {
     "id": "ITEM_003330",
@@ -2971,9 +2971,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "乾坤戰袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao chien thien dia",
+    "abbrev": "ACTD",
+    "status": "done"
   },
   {
     "id": "ITEM_003364",
@@ -2983,9 +2983,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "受損的盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap hu hong",
+    "abbrev": "GHH",
+    "status": "done"
   },
   {
     "id": "ITEM_003398",
@@ -2995,9 +2995,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "朽爛的長袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao thoi nat",
+    "abbrev": "ATN",
+    "status": "done"
   },
   {
     "id": "ITEM_0033CC",
@@ -3007,9 +3007,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "詛咒長袍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao nguyen rua",
+    "abbrev": "ANR",
+    "status": "done"
   },
   {
     "id": "ITEM_003400",
@@ -3019,9 +3019,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "純金盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap vang",
+    "abbrev": "GV",
+    "status": "done"
   },
   {
     "id": "ITEM_003434",
@@ -3031,9 +3031,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "愚王盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap vua ngu",
+    "abbrev": "GVN",
+    "status": "done"
   },
   {
     "id": "ITEM_003468",
@@ -3043,9 +3043,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "瑪克盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap Mark",
+    "abbrev": "Mark",
+    "status": "done"
   },
   {
     "id": "ITEM_00349C",
@@ -3055,9 +3055,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "布莉盔甲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giap Buri",
+    "abbrev": "Buri",
+    "status": "done"
   },
   {
     "id": "ITEM_0034D0",
@@ -3067,9 +3067,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "銀盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien bac",
+    "abbrev": "KB",
+    "status": "done"
   },
   {
     "id": "ITEM_003504",
@@ -3079,9 +3079,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "環翼盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien canh",
+    "abbrev": "KC",
+    "status": "done"
   },
   {
     "id": "ITEM_003538",
@@ -3091,9 +3091,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "鳶之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien dieu",
+    "abbrev": "KD",
+    "status": "done"
   },
   {
     "id": "ITEM_00356C",
@@ -3103,9 +3103,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "暗夜之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien dem toi",
+    "abbrev": "KDT",
+    "status": "done"
   },
   {
     "id": "ITEM_0035A0",
@@ -3115,9 +3115,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "巨靈之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien cu",
+    "abbrev": "KC",
+    "status": "done"
   },
   {
     "id": "ITEM_0035D4",
@@ -3127,9 +3127,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金紋之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien van",
+    "abbrev": "KV",
+    "status": "done"
   },
   {
     "id": "ITEM_003608",
@@ -3139,9 +3139,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien phep",
+    "abbrev": "KP",
+    "status": "done"
   },
   {
     "id": "ITEM_00363C",
@@ -3151,9 +3151,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "電光之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien dien",
+    "abbrev": "KD",
+    "status": "done"
   },
   {
     "id": "ITEM_003670",
@@ -3163,9 +3163,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火雲之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien hoa may",
+    "abbrev": "KHM",
+    "status": "done"
   },
   {
     "id": "ITEM_0036A4",
@@ -3175,9 +3175,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "寒霜之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien bang",
+    "abbrev": "KB",
+    "status": "done"
   },
   {
     "id": "ITEM_0036D8",
@@ -3187,9 +3187,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "光明之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien sang",
+    "abbrev": "KS",
+    "status": "done"
   },
   {
     "id": "ITEM_00370C",
@@ -3199,9 +3199,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "惡靈之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien ac",
+    "abbrev": "KA",
+    "status": "done"
   },
   {
     "id": "ITEM_003740",
@@ -3211,9 +3211,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火龍之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien hoa long",
+    "abbrev": "KHL",
+    "status": "done"
   },
   {
     "id": "ITEM_003774",
@@ -3223,9 +3223,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖母之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien thanh mau",
+    "abbrev": "KTM",
+    "status": "done"
   },
   {
     "id": "ITEM_0037A8",
@@ -3235,9 +3235,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "野室之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien Yashi",
+    "abbrev": "KY",
+    "status": "done"
   },
   {
     "id": "ITEM_0037DC",
@@ -3247,9 +3247,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "英雄之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien anh hung",
+    "abbrev": "KAH",
+    "status": "done"
   },
   {
     "id": "ITEM_003810",
@@ -3259,9 +3259,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "詛咒之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien nguyen rua",
+    "abbrev": "KNR",
+    "status": "done"
   },
   {
     "id": "ITEM_003844",
@@ -3271,9 +3271,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黃金之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien vang",
+    "abbrev": "KV",
+    "status": "done"
   },
   {
     "id": "ITEM_003878",
@@ -3283,9 +3283,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "愚王之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien vua ngu",
+    "abbrev": "KVN",
+    "status": "done"
   },
   {
     "id": "ITEM_0038AC",
@@ -3295,9 +3295,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "馬克之盾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khien Mark",
+    "abbrev": "Mark",
+    "status": "done"
   },
   {
     "id": "ITEM_0038E0",
@@ -3307,9 +3307,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "水晶之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan thuy tinh",
+    "abbrev": "NTT",
+    "status": "done"
   },
   {
     "id": "ITEM_003914",
@@ -3319,9 +3319,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "天使的戒指",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan thien than",
+    "abbrev": "NTT",
+    "status": "done"
   },
   {
     "id": "ITEM_003948",
@@ -3331,9 +3331,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "銀之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan bac",
+    "abbrev": "NB",
+    "status": "done"
   },
   {
     "id": "ITEM_00397C",
@@ -3343,9 +3343,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "銀之項鍊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Day chuyen bac",
+    "abbrev": "DCB",
+    "status": "done"
   },
   {
     "id": "ITEM_0039B0",
@@ -3355,9 +3355,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "銀之耳環",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bong tai bac",
+    "abbrev": "BTB",
+    "status": "done"
   },
   {
     "id": "ITEM_0039E4",
@@ -3367,9 +3367,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "守護聖戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan ho menh",
+    "abbrev": "NHM",
+    "status": "done"
   },
   {
     "id": "ITEM_003A18",
@@ -3379,9 +3379,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "守護耳環",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bong tai ho menh",
+    "abbrev": "BTHM",
+    "status": "done"
   },
   {
     "id": "ITEM_003A4C",
@@ -3391,9 +3391,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神秘之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan bi an",
+    "abbrev": "NBA",
+    "status": "done"
   },
   {
     "id": "ITEM_003A80",
@@ -3403,9 +3403,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "死靈魔戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan tu linh",
+    "abbrev": "NTL",
+    "status": "done"
   },
   {
     "id": "ITEM_003AB4",
@@ -3415,9 +3415,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "幸運之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan may man",
+    "abbrev": "NMM",
+    "status": "done"
   },
   {
     "id": "ITEM_003AE8",
@@ -3427,9 +3427,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "惡魔之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan ac ma",
+    "abbrev": "NAM",
+    "status": "done"
   },
   {
     "id": "ITEM_003B1C",
@@ -3439,9 +3439,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖者之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan thanh gia",
+    "abbrev": "NTG",
+    "status": "done"
   },
   {
     "id": "ITEM_003B50",
@@ -3451,9 +3451,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火龍之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan hoa long",
+    "abbrev": "NHL",
+    "status": "done"
   },
   {
     "id": "ITEM_003B84",
@@ -3463,9 +3463,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "冰龍之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan bang long",
+    "abbrev": "NBL",
+    "status": "done"
   },
   {
     "id": "ITEM_003BB8",
@@ -3475,9 +3475,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "地龍之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan dat long",
+    "abbrev": "NDL",
+    "status": "done"
   },
   {
     "id": "ITEM_003BEC",
@@ -3487,9 +3487,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "霸王之戒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan ba vuong",
+    "abbrev": "NBV",
+    "status": "done"
   },
   {
     "id": "ITEM_003C20",
@@ -3499,9 +3499,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "困惑之環",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vong hoang mang",
+    "abbrev": "VHM",
+    "status": "done"
   },
   {
     "id": "ITEM_003C54",
@@ -3511,9 +3511,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "詛咒項鍊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Day chuyen nguyen rua",
+    "abbrev": "DCNR",
+    "status": "done"
   },
   {
     "id": "ITEM_003C88",
@@ -3523,9 +3523,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "純金項鍊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Day chuyen vang",
+    "abbrev": "DCV",
+    "status": "done"
   },
   {
     "id": "ITEM_003CBC",
@@ -3535,9 +3535,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "戰士的徽章",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Huy hieu chien si",
+    "abbrev": "HHCS",
+    "status": "done"
   },
   {
     "id": "ITEM_003CF0",
@@ -3547,9 +3547,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "皮革之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay da",
+    "abbrev": "GD",
+    "status": "done"
   },
   {
     "id": "ITEM_003D24",
@@ -3559,9 +3559,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "矮人族之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay nguoi lun",
+    "abbrev": "GNL",
+    "status": "done"
   },
   {
     "id": "ITEM_003D58",
@@ -3571,9 +3571,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "弓箭手之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay cung thu",
+    "abbrev": "GCT",
+    "status": "done"
   },
   {
     "id": "ITEM_003D8C",
@@ -3583,9 +3583,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "劍士之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay kiem si",
+    "abbrev": "GKS",
+    "status": "done"
   },
   {
     "id": "ITEM_003DC0",
@@ -3595,9 +3595,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "騎士之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay ky si",
+    "abbrev": "GQS",
+    "status": "done"
   },
   {
     "id": "ITEM_003DF4",
@@ -3607,9 +3607,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay phep",
+    "abbrev": "GP",
+    "status": "done"
   },
   {
     "id": "ITEM_003E28",
@@ -3619,9 +3619,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "疾風之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay gio",
+    "abbrev": "GG",
+    "status": "done"
   },
   {
     "id": "ITEM_003E5C",
@@ -3631,9 +3631,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "守護之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay tho",
+    "abbrev": "GT",
+    "status": "done"
   },
   {
     "id": "ITEM_003E90",
@@ -3643,9 +3643,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "皇家之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay hoang gia",
+    "abbrev": "GHG",
+    "status": "done"
   },
   {
     "id": "ITEM_003EC4",
@@ -3655,9 +3655,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雙翼之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay doi canh",
+    "abbrev": "GDC",
+    "status": "done"
   },
   {
     "id": "ITEM_003EF8",
@@ -3667,9 +3667,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神秘之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay bi an",
+    "abbrev": "GBA",
+    "status": "done"
   },
   {
     "id": "ITEM_003F2C",
@@ -3679,9 +3679,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖靈之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay thanh linh",
+    "abbrev": "GTL",
+    "status": "done"
   },
   {
     "id": "ITEM_003F60",
@@ -3691,9 +3691,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火龍之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay hoa long",
+    "abbrev": "GHL",
+    "status": "done"
   },
   {
     "id": "ITEM_003F94",
@@ -3703,9 +3703,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "野室之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay Yashi",
+    "abbrev": "GY",
+    "status": "done"
   },
   {
     "id": "ITEM_003FC8",
@@ -3715,9 +3715,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神聖之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay than",
+    "abbrev": "GThan",
+    "status": "done"
   },
   {
     "id": "ITEM_003FFC",
@@ -3727,9 +3727,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "力量之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay suc manh",
+    "abbrev": "GSM",
+    "status": "done"
   },
   {
     "id": "ITEM_004030",
@@ -3739,9 +3739,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "翼猿之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay vuon canh",
+    "abbrev": "GVC",
+    "status": "done"
   },
   {
     "id": "ITEM_004064",
@@ -3751,9 +3751,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "詛咒之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay nguyen rua",
+    "abbrev": "GNR",
+    "status": "done"
   },
   {
     "id": "ITEM_004098",
@@ -3763,9 +3763,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魅惑之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay me hoac",
+    "abbrev": "GMH",
+    "status": "done"
   },
   {
     "id": "ITEM_0040CC",
@@ -3775,9 +3775,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黃金之靴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giay vang",
+    "abbrev": "GV",
+    "status": "done"
   },
   {
     "id": "ITEM_004100",
@@ -3787,9 +3787,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "破岩之水",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nuoc pha da",
+    "abbrev": "NPD",
+    "status": "done"
   },
   {
     "id": "ITEM_004134",
@@ -3799,9 +3799,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "洞窟的鑰匙",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chia khoa hang",
+    "abbrev": "CKH",
+    "status": "done"
   },
   {
     "id": "ITEM_004168",
@@ -3811,9 +3811,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "路基得的菸斗",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tieu Lucifer",
+    "abbrev": "Lucifer",
+    "status": "done"
   },
   {
     "id": "ITEM_00419C",
@@ -3823,9 +3823,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "路基得的腰帶",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "That lung Lucifer",
+    "abbrev": "TL Luc",
+    "status": "done"
   },
   {
     "id": "ITEM_0041D0",
@@ -3835,9 +3835,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "調合液",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dung dich",
+    "abbrev": "DD",
+    "status": "done"
   },
   {
     "id": "ITEM_004204",
@@ -3847,9 +3847,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "赤紅粉",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bot do",
+    "abbrev": "BD",
+    "status": "done"
   },
   {
     "id": "ITEM_004238",
@@ -3859,9 +3859,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "破岩之粉",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bot pha da",
+    "abbrev": "BPD",
+    "status": "done"
   },
   {
     "id": "ITEM_00426C",
@@ -3871,9 +3871,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "門扉之鑰",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chia khoa cua",
+    "abbrev": "CKC",
+    "status": "done"
   },
   {
     "id": "ITEM_0042A0",
@@ -3883,9 +3883,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "精靈的護符",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bua tinh linh",
+    "abbrev": "BTL",
+    "status": "done"
   },
   {
     "id": "ITEM_0042D4",
@@ -3895,9 +3895,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "訂購單",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Don dat hang",
+    "abbrev": "DDH",
+    "status": "done"
   },
   {
     "id": "ITEM_004308",
@@ -3907,9 +3907,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "老鼠的尾巴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Duoi chuot",
+    "abbrev": "DC",
+    "status": "done"
   },
   {
     "id": "ITEM_00433C",
@@ -3919,9 +3919,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "炸藥",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuoc no",
+    "abbrev": "TN",
+    "status": "done"
   },
   {
     "id": "ITEM_004370",
@@ -3931,9 +3931,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雨露之草",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Co suong mua",
+    "abbrev": "CSM",
+    "status": "done"
   },
   {
     "id": "ITEM_0043A4",
@@ -3943,9 +3943,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神秘之錫",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hop bi an",
+    "abbrev": "HBA",
+    "status": "done"
   },
   {
     "id": "ITEM_0043D8",
@@ -3955,9 +3955,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "非賣物品",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khong ban",
+    "abbrev": "KB",
+    "status": "done"
   },
   {
     "id": "ITEM_00467C",
@@ -3967,9 +3967,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "精靈水",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nuoc tinh linh",
+    "abbrev": "NTL",
+    "status": "done"
   },
   {
     "id": "ITEM_0046B0",
@@ -3979,9 +3979,9 @@
     "raw_bytes": 16,
     "ascii_max": 14,
     "original": "莫布利茲的秘術本",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Sach bi thuat Mobliz",
+    "abbrev": "Mob",
+    "status": "done"
   },
   {
     "id": "ITEM_004718",
@@ -3991,9 +3991,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "火球術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cau lua",
+    "abbrev": "C.Lu",
+    "status": "done"
   },
   {
     "id": "ITEM_00474C",
@@ -4003,9 +4003,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "火舌術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Luoi lua",
+    "abbrev": "L.Lu",
+    "status": "done"
   },
   {
     "id": "ITEM_004780",
@@ -4015,9 +4015,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "連環火球術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cau lua lien",
+    "abbrev": "CL Lua",
+    "status": "done"
   },
   {
     "id": "ITEM_0047B4",
@@ -4027,9 +4027,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "熱氣迴風",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khi nong",
+    "abbrev": "K.Nong",
+    "status": "done"
   },
   {
     "id": "ITEM_0047E8",
@@ -4039,9 +4039,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "迴轉火球術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cau lua xoay",
+    "abbrev": "CL Xoay",
+    "status": "done"
   },
   {
     "id": "ITEM_00481C",
@@ -4051,9 +4051,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "火神的氣息",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hoi tho lua",
+    "abbrev": "H.Lua",
+    "status": "done"
   },
   {
     "id": "ITEM_004850",
@@ -4063,9 +4063,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "極殺火燄壁",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tuong lua",
+    "abbrev": "T.Lua",
+    "status": "done"
   },
   {
     "id": "ITEM_004884",
@@ -4075,9 +4075,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "末日之火",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Lua tan the",
+    "abbrev": "Lua TT",
+    "status": "done"
   },
   {
     "id": "ITEM_0048B8",
@@ -4087,9 +4087,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "火炎魔法Ｌ９",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep lua cap 9",
+    "abbrev": "Lua L9",
+    "status": "done"
   },
   {
     "id": "ITEM_0048EC",
@@ -4099,9 +4099,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "冰錐術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mui bang",
+    "abbrev": "M.ba",
+    "status": "done"
   },
   {
     "id": "ITEM_004920",
@@ -4111,9 +4111,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "冰箭術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten bang",
+    "abbrev": "T.ba",
+    "status": "done"
   },
   {
     "id": "ITEM_004954",
@@ -4123,9 +4123,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "冰晶灰塵",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bui bang tinh",
+    "abbrev": "B.Bang",
+    "status": "done"
   },
   {
     "id": "ITEM_004988",
@@ -4135,9 +4135,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "冰槍術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong bang",
+    "abbrev": "T.ba",
+    "status": "done"
   },
   {
     "id": "ITEM_0049BC",
@@ -4147,9 +4147,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "暴風低氣壓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ap thap bao",
+    "abbrev": "Ap thap",
+    "status": "done"
   },
   {
     "id": "ITEM_0049F0",
@@ -4159,9 +4159,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "冰柱術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cot bang",
+    "abbrev": "C.ba",
+    "status": "done"
   },
   {
     "id": "ITEM_004A24",
@@ -4171,9 +4171,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "冰冷的擁抱",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vong om lanh",
+    "abbrev": "Om lanh",
+    "status": "done"
   },
   {
     "id": "ITEM_004A58",
@@ -4183,9 +4183,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "寒冰女神的祝福",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phuc nu than bang",
+    "abbrev": "P.NT Bang",
+    "status": "done"
   },
   {
     "id": "ITEM_004A8C",
@@ -4195,9 +4195,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "結凍魔法Ｌ９",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep bang cap 9",
+    "abbrev": "Bang L9",
+    "status": "done"
   },
   {
     "id": "ITEM_004AC0",
@@ -4207,9 +4207,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "風暴藍波",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Song xanh bao",
+    "abbrev": "S.Xanh",
+    "status": "done"
   },
   {
     "id": "ITEM_004AF4",
@@ -4219,9 +4219,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "電光箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten dien quang",
+    "abbrev": "T.di",
+    "status": "done"
   },
   {
     "id": "ITEM_004B28",
@@ -4231,9 +4231,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "龍捲風",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Loc xoay",
+    "abbrev": "Loc",
+    "status": "done"
   },
   {
     "id": "ITEM_004B5C",
@@ -4243,9 +4243,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "閃電術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep set",
+    "abbrev": "Set",
+    "status": "done"
   },
   {
     "id": "ITEM_004B90",
@@ -4255,9 +4255,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "狂氣光波",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Song quang dien",
+    "abbrev": "S.quan",
+    "status": "done"
   },
   {
     "id": "ITEM_004BC4",
@@ -4267,9 +4267,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "死亡螺旋",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Xoay tu than",
+    "abbrev": "X.Thoi",
+    "status": "done"
   },
   {
     "id": "ITEM_004BF8",
@@ -4279,9 +4279,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雷神之鎚",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bua than Set",
+    "abbrev": "B.Set",
+    "status": "done"
   },
   {
     "id": "ITEM_004C2C",
@@ -4291,9 +4291,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "雷神的憤怒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Set than gian",
+    "abbrev": "S.Gian",
+    "status": "done"
   },
   {
     "id": "ITEM_004C60",
@@ -4303,9 +4303,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "大氣魔法Ｌ９",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep gio cap 9",
+    "abbrev": "Gio L9",
+    "status": "done"
   },
   {
     "id": "ITEM_004C94",
@@ -4315,9 +4315,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "魔法箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten ma phap",
+    "abbrev": "T.ma",
+    "status": "done"
   },
   {
     "id": "ITEM_004CC8",
@@ -4327,9 +4327,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "催眠術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thoi mien",
+    "abbrev": "Mien",
+    "status": "done"
   },
   {
     "id": "ITEM_004CFC",
@@ -4339,9 +4339,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "精神力量",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Suc tinh than",
+    "abbrev": "T.Than",
+    "status": "done"
   },
   {
     "id": "ITEM_004D30",
@@ -4351,9 +4351,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "幻覺術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao giac",
+    "abbrev": "Ao",
+    "status": "done"
   },
   {
     "id": "ITEM_004D64",
@@ -4363,9 +4363,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神清氣爽",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than khai khi sang",
+    "abbrev": "T.Khai",
+    "status": "done"
   },
   {
     "id": "ITEM_004D98",
@@ -4375,9 +4375,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "神氣降魔咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ma giang than khi",
+    "abbrev": "Ma giang",
+    "status": "done"
   },
   {
     "id": "ITEM_004DCC",
@@ -4387,9 +4387,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法炸彈",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bom ma phap",
+    "abbrev": "B.Phep",
+    "status": "done"
   },
   {
     "id": "ITEM_004E00",
@@ -4399,9 +4399,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "幸運女神的微笑",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nuoi cuoi nu than may",
+    "abbrev": "NT May",
+    "status": "done"
   },
   {
     "id": "ITEM_004E34",
@@ -4411,9 +4411,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "精神魔法Ｌ９",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep tinh cap 9",
+    "abbrev": "Tinh L9",
+    "status": "done"
   },
   {
     "id": "ITEM_004E68",
@@ -4423,9 +4423,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "樹之精靈的歌唱",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bai hat tinh linh cay",
+    "abbrev": "Hat Cay",
+    "status": "done"
   },
   {
     "id": "ITEM_004E9C",
@@ -4435,9 +4435,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "光之精靈的讚美",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ca ngoi tinh linh sang",
+    "abbrev": "Ca Sang",
+    "status": "done"
   },
   {
     "id": "ITEM_004ED0",
@@ -4447,9 +4447,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "水之精靈的獻禮",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Le vat tinh linh nuoc",
+    "abbrev": "TLL Nuoc",
+    "status": "done"
   },
   {
     "id": "ITEM_004F04",
@@ -4459,9 +4459,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "冰之精靈的舞蹈",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vu dieu tinh linh bang",
+    "abbrev": "Mua Bang",
+    "status": "done"
   },
   {
     "id": "ITEM_004F38",
@@ -4471,9 +4471,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火龍之舌",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Luoi hoa long",
+    "abbrev": "L.Rong",
+    "status": "done"
   },
   {
     "id": "ITEM_004F6C",
@@ -4483,9 +4483,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "惡魔的邀請",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Loi moi ac ma",
+    "abbrev": "Moi Ma",
+    "status": "done"
   },
   {
     "id": "ITEM_004FA0",
@@ -4495,9 +4495,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "幻獸之爪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuot thu ao",
+    "abbrev": "V.Thu",
+    "status": "done"
   },
   {
     "id": "ITEM_004FD4",
@@ -4507,9 +4507,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "冥龍亂舞",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Minh long loan vu",
+    "abbrev": "R.Loan",
+    "status": "done"
   },
   {
     "id": "ITEM_005008",
@@ -4519,9 +4519,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "召喚魔法Ｌ９",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep trieu cap 9",
+    "abbrev": "Trieu L9",
+    "status": "done"
   },
   {
     "id": "ITEM_00503C",
@@ -4531,9 +4531,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "閃光咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu sang",
+    "abbrev": "Sang",
+    "status": "done"
   },
   {
     "id": "ITEM_005070",
@@ -4543,9 +4543,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "恢復咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu hoi phuc",
+    "abbrev": "Hoi",
+    "status": "done"
   },
   {
     "id": "ITEM_0050A4",
@@ -4555,9 +4555,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "神農咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu Than Nong",
+    "abbrev": "T.ch",
+    "status": "done"
   },
   {
     "id": "ITEM_0050D8",
@@ -4567,9 +4567,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "超級恢復咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hoi phuc sieu cap",
+    "abbrev": "H.Sieu",
+    "status": "done"
   },
   {
     "id": "ITEM_00510C",
@@ -4579,9 +4579,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "聖光咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu thanh quang",
+    "abbrev": "T.ch",
+    "status": "done"
   },
   {
     "id": "ITEM_005140",
@@ -4591,9 +4591,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "蘇生咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu hoi sinh",
+    "abbrev": "Sinh",
+    "status": "done"
   },
   {
     "id": "ITEM_005174",
@@ -4603,9 +4603,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "天賜神蹟",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than tich troi ban",
+    "abbrev": "T.Tich",
+    "status": "done"
   },
   {
     "id": "ITEM_0051A8",
@@ -4615,9 +4615,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "天界之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem thien gioi",
+    "abbrev": "K.thie",
+    "status": "done"
   },
   {
     "id": "ITEM_0051DC",
@@ -4627,9 +4627,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "神聖魔法Ｌ９",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep than cap 9",
+    "abbrev": "Than L9",
+    "status": "done"
   },
   {
     "id": "ITEM_005210",
@@ -4639,9 +4639,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗之手",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ban tay bong toi",
+    "abbrev": "B.tay",
+    "status": "done"
   },
   {
     "id": "ITEM_005244",
@@ -4651,9 +4651,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗之箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten bong toi",
+    "abbrev": "T.Toi",
+    "status": "done"
   },
   {
     "id": "ITEM_005278",
@@ -4663,9 +4663,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "妖氣四溢",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Yeu khi tran day",
+    "abbrev": "Y.Khi",
+    "status": "done"
   },
   {
     "id": "ITEM_0052AC",
@@ -4675,9 +4675,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "暗靈之潮",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Song linh toi",
+    "abbrev": "S.Toi",
+    "status": "done"
   },
   {
     "id": "ITEM_0052E0",
@@ -4687,9 +4687,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "邪惡之夢",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giac mo ac",
+    "abbrev": "G.mo",
+    "status": "done"
   },
   {
     "id": "ITEM_005314",
@@ -4699,9 +4699,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "混沌之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem hon loan",
+    "abbrev": "K.Hon",
+    "status": "done"
   },
   {
     "id": "ITEM_005348",
@@ -4711,9 +4711,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "冥界騎士的洗禮",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Le rua ky si minh gioi",
+    "abbrev": "Le KS",
+    "status": "done"
   },
   {
     "id": "ITEM_00537C",
@@ -4723,9 +4723,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "冥王的敬酒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Minh vuong kinh ruou",
+    "abbrev": "M.Ruou",
+    "status": "done"
   },
   {
     "id": "ITEM_0053B0",
@@ -4735,9 +4735,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "黑暗魔法Ｌ９",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep toi cap 9",
+    "abbrev": "Toi L9",
+    "status": "done"
   },
   {
     "id": "ITEM_0053E4",
@@ -4747,9 +4747,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗之眼",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mat bong toi",
+    "abbrev": "Mat",
+    "status": "done"
   },
   {
     "id": "ITEM_005418",
@@ -4759,9 +4759,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "轉運咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chuyen van",
+    "abbrev": "Van",
+    "status": "done"
   },
   {
     "id": "ITEM_00544C",
@@ -4771,9 +4771,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "夢魘",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ac mong",
+    "abbrev": "AM",
+    "status": "done"
   },
   {
     "id": "ITEM_005480",
@@ -4783,9 +4783,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "麻痺光線",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tia te liet",
+    "abbrev": "Tia",
+    "status": "done"
   },
   {
     "id": "ITEM_0054B4",
@@ -4795,9 +4795,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "回復體力",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hoi phuc the luc",
+    "abbrev": "Hoi",
+    "status": "done"
   },
   {
     "id": "ITEM_0054E8",
@@ -4807,9 +4807,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗炸彈",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bom bong toi",
+    "abbrev": "Bom",
+    "status": "done"
   },
   {
     "id": "ITEM_00551C",
@@ -4819,9 +4819,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "冥界使者的牽引",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dan dat su gia minh gioi",
+    "abbrev": "Dan Linh",
+    "status": "done"
   },
   {
     "id": "ITEM_005550",
@@ -4831,9 +4831,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "死神的呼喚",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Loi goi tu than",
+    "abbrev": "Goi",
+    "status": "done"
   },
   {
     "id": "ITEM_005584",
@@ -4843,8 +4843,8 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "咒術魔法Ｌ９",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep chu cap 9",
+    "abbrev": "Chu L9",
+    "status": "done"
   }
 ]

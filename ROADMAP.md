@@ -7,13 +7,13 @@
 - [ ] Tool build patch nguoc vao .TBL (`tools/build_patch.py`)
 - [ ] Script test nhanh trong DOSBox
 
-## Phase 1 - UI co ban (~700 chuoi)
+## Phase 1 - UI co ban (~700 chuoi) [HOAN TAT 655/655]
 
-- [ ] MENU.TBL - ten phep, menu
-- [ ] ITEM.TBL - ten vat pham
-- [ ] SKILL.TBL - ten ky nang
-- [ ] CLASS.TBL - ten class
-- [ ] Hoan tat `docs/HUONG-DAN-VIET-TAT.md` cho phase 1
+- [x] MENU.TBL - ten phep, menu (64)
+- [x] ITEM.TBL - ten vat pham (404)
+- [x] SKILL.TBL - ten ky nang (73)
+- [x] CLASS.TBL - ten class (114)
+- [x] Hoan tat `docs/HUONG-DAN-VIET-TAT.md` cho phase 1
 
 ## Phase 2 - Gameplay (~500 chuoi)
 

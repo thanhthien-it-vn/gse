@@ -8,8 +8,8 @@
     "ascii_max": 4,
     "original": "火球術",
     "translated": "Cau lua",
-    "abbrev": "C.Lua",
-    "status": "sample"
+    "abbrev": "C.Lu",
+    "status": "done"
   },
   {
     "id": "MENU_000014",
@@ -20,8 +20,8 @@
     "ascii_max": 4,
     "original": "火舌術",
     "translated": "Luoi lua",
-    "abbrev": "L.Lua",
-    "status": "sample"
+    "abbrev": "L.Lu",
+    "status": "done"
   },
   {
     "id": "MENU_000027",
@@ -33,7 +33,7 @@
     "original": "連環火球術",
     "translated": "Cau lua lien",
     "abbrev": "CL Lua",
-    "status": "sample"
+    "status": "done"
   },
   {
     "id": "MENU_00003A",
@@ -45,7 +45,7 @@
     "original": "熱氣迴風",
     "translated": "Khi nong",
     "abbrev": "K.Nong",
-    "status": "sample"
+    "status": "done"
   },
   {
     "id": "MENU_00004D",
@@ -57,7 +57,7 @@
     "original": "迴轉火球術",
     "translated": "Cau lua xoay",
     "abbrev": "CL Xoay",
-    "status": "sample"
+    "status": "done"
   },
   {
     "id": "MENU_000060",
@@ -69,7 +69,7 @@
     "original": "火神的氣息",
     "translated": "Hoi tho lua",
     "abbrev": "H.Lua",
-    "status": "sample"
+    "status": "done"
   },
   {
     "id": "MENU_000073",
@@ -81,7 +81,7 @@
     "original": "極殺火燄壁",
     "translated": "Tuong lua",
     "abbrev": "T.Lua",
-    "status": "sample"
+    "status": "done"
   },
   {
     "id": "MENU_000086",
@@ -91,9 +91,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "末日之火",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Lua tan the",
+    "abbrev": "Lua TT",
+    "status": "done"
   },
   {
     "id": "MENU_0000AC",
@@ -104,8 +104,8 @@
     "ascii_max": 4,
     "original": "冰錐術",
     "translated": "Mui bang",
-    "abbrev": "M.Bang",
-    "status": "sample"
+    "abbrev": "M.ba",
+    "status": "done"
   },
   {
     "id": "MENU_0000BF",
@@ -116,8 +116,8 @@
     "ascii_max": 4,
     "original": "冰箭術",
     "translated": "Ten bang",
-    "abbrev": "T.Bang",
-    "status": "sample"
+    "abbrev": "T.ba",
+    "status": "done"
   },
   {
     "id": "MENU_0000D2",
@@ -127,9 +127,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "冰晶灰塵",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bui bang tinh",
+    "abbrev": "B.Bang",
+    "status": "done"
   },
   {
     "id": "MENU_0000E5",
@@ -139,9 +139,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "冰槍術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong bang",
+    "abbrev": "T.ba",
+    "status": "done"
   },
   {
     "id": "MENU_0000F8",
@@ -151,9 +151,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "暴風低氣壓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ap thap bao",
+    "abbrev": "Ap thap",
+    "status": "done"
   },
   {
     "id": "MENU_00010B",
@@ -163,9 +163,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "冰柱術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cot bang",
+    "abbrev": "C.ba",
+    "status": "done"
   },
   {
     "id": "MENU_00011E",
@@ -175,9 +175,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "冰冷的擁抱",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vong om lanh",
+    "abbrev": "Om lanh",
+    "status": "done"
   },
   {
     "id": "MENU_000131",
@@ -187,9 +187,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "寒冰女神的祝福",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phuc nu than bang",
+    "abbrev": "P.NT Bang",
+    "status": "done"
   },
   {
     "id": "MENU_000157",
@@ -199,9 +199,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "風暴藍波",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Song xanh bao",
+    "abbrev": "S.Xanh",
+    "status": "done"
   },
   {
     "id": "MENU_00016A",
@@ -211,9 +211,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "電光箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten dien quang",
+    "abbrev": "T.di",
+    "status": "done"
   },
   {
     "id": "MENU_00017D",
@@ -223,9 +223,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "龍捲風",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Loc xoay",
+    "abbrev": "Loc",
+    "status": "done"
   },
   {
     "id": "MENU_000190",
@@ -235,9 +235,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "閃電術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep set",
+    "abbrev": "Set",
+    "status": "done"
   },
   {
     "id": "MENU_0001A3",
@@ -247,9 +247,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "狂氣光波",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Song quang dien",
+    "abbrev": "S.quan",
+    "status": "done"
   },
   {
     "id": "MENU_0001B6",
@@ -259,9 +259,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "死亡螺旋",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Xoay tu than",
+    "abbrev": "X.Thoi",
+    "status": "done"
   },
   {
     "id": "MENU_0001C9",
@@ -271,9 +271,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雷神之槌",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bua than Set",
+    "abbrev": "B.Set",
+    "status": "done"
   },
   {
     "id": "MENU_0001DC",
@@ -283,9 +283,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "雷神的憤怒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Set than gian",
+    "abbrev": "S.Gian",
+    "status": "done"
   },
   {
     "id": "MENU_000202",
@@ -295,9 +295,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "魔法箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten ma phap",
+    "abbrev": "T.ma",
+    "status": "done"
   },
   {
     "id": "MENU_000215",
@@ -307,9 +307,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "催眠術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thoi mien",
+    "abbrev": "Mien",
+    "status": "done"
   },
   {
     "id": "MENU_000228",
@@ -319,9 +319,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "精神力量",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Suc tinh than",
+    "abbrev": "T.Than",
+    "status": "done"
   },
   {
     "id": "MENU_00023B",
@@ -331,9 +331,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "幻覺術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ao giac",
+    "abbrev": "Ao",
+    "status": "done"
   },
   {
     "id": "MENU_00024E",
@@ -343,9 +343,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神清氣爽",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than khai khi sang",
+    "abbrev": "T.Khai",
+    "status": "done"
   },
   {
     "id": "MENU_000261",
@@ -355,9 +355,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "神氣降魔咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ma giang than khi",
+    "abbrev": "Ma giang",
+    "status": "done"
   },
   {
     "id": "MENU_000274",
@@ -367,9 +367,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法炸彈",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bom ma phap",
+    "abbrev": "B.Phep",
+    "status": "done"
   },
   {
     "id": "MENU_000287",
@@ -379,9 +379,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "幸運女神的微笑",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nuoi cuoi nu than may",
+    "abbrev": "NT May",
+    "status": "done"
   },
   {
     "id": "MENU_0002AD",
@@ -391,9 +391,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "樹之精靈的歌唱",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bai hat tinh linh cay",
+    "abbrev": "Hat Cay",
+    "status": "done"
   },
   {
     "id": "MENU_0002C0",
@@ -403,9 +403,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "光之精靈的讚美",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ca ngoi tinh linh sang",
+    "abbrev": "Ca Sang",
+    "status": "done"
   },
   {
     "id": "MENU_0002D3",
@@ -415,9 +415,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "水之精靈的獻禮",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Le vat tinh linh nuoc",
+    "abbrev": "TLL Nuoc",
+    "status": "done"
   },
   {
     "id": "MENU_0002E6",
@@ -427,9 +427,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "冰之精靈的舞蹈",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vu dieu tinh linh bang",
+    "abbrev": "Mua Bang",
+    "status": "done"
   },
   {
     "id": "MENU_0002F9",
@@ -439,9 +439,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "火龍之舌",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Luoi hoa long",
+    "abbrev": "L.Rong",
+    "status": "done"
   },
   {
     "id": "MENU_00030C",
@@ -451,9 +451,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "惡魔的邀請",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Loi moi ac ma",
+    "abbrev": "Moi Ma",
+    "status": "done"
   },
   {
     "id": "MENU_00031F",
@@ -463,9 +463,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "幻獸之爪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuot thu ao",
+    "abbrev": "V.Thu",
+    "status": "done"
   },
   {
     "id": "MENU_000332",
@@ -475,9 +475,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "冥龍亂舞",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Minh long loan vu",
+    "abbrev": "R.Loan",
+    "status": "done"
   },
   {
     "id": "MENU_000358",
@@ -487,9 +487,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "閃光咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu sang",
+    "abbrev": "Sang",
+    "status": "done"
   },
   {
     "id": "MENU_00036B",
@@ -499,9 +499,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "恢復咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu hoi phuc",
+    "abbrev": "Hoi",
+    "status": "done"
   },
   {
     "id": "MENU_00037E",
@@ -511,9 +511,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "神農咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu Than Nong",
+    "abbrev": "T.ch",
+    "status": "done"
   },
   {
     "id": "MENU_000391",
@@ -523,9 +523,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "超級恢復咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hoi phuc sieu cap",
+    "abbrev": "H.Sieu",
+    "status": "done"
   },
   {
     "id": "MENU_0003A4",
@@ -535,9 +535,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "聖光咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu thanh quang",
+    "abbrev": "T.ch",
+    "status": "done"
   },
   {
     "id": "MENU_0003B7",
@@ -547,9 +547,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "蘇生咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than chu hoi sinh",
+    "abbrev": "Sinh",
+    "status": "done"
   },
   {
     "id": "MENU_0003CA",
@@ -559,9 +559,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "天賜神蹟",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than tich troi ban",
+    "abbrev": "T.Tich",
+    "status": "done"
   },
   {
     "id": "MENU_0003DD",
@@ -571,9 +571,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "天界之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem thien gioi",
+    "abbrev": "K.thie",
+    "status": "done"
   },
   {
     "id": "MENU_000403",
@@ -583,9 +583,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗之手",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ban tay bong toi",
+    "abbrev": "B.tay",
+    "status": "done"
   },
   {
     "id": "MENU_000416",
@@ -595,9 +595,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗之箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten bong toi",
+    "abbrev": "T.Toi",
+    "status": "done"
   },
   {
     "id": "MENU_000429",
@@ -607,9 +607,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "妖氣四溢",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Yeu khi tran day",
+    "abbrev": "Y.Khi",
+    "status": "done"
   },
   {
     "id": "MENU_00043C",
@@ -619,9 +619,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "暗靈之潮",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Song linh toi",
+    "abbrev": "S.Toi",
+    "status": "done"
   },
   {
     "id": "MENU_00044F",
@@ -631,9 +631,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "邪惡之夢",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giac mo ac",
+    "abbrev": "G.mo",
+    "status": "done"
   },
   {
     "id": "MENU_000462",
@@ -643,9 +643,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "混沌之劍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem hon loan",
+    "abbrev": "K.Hon",
+    "status": "done"
   },
   {
     "id": "MENU_000475",
@@ -655,9 +655,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "冥界騎士的洗禮",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Le rua ky si minh gioi",
+    "abbrev": "Le KS",
+    "status": "done"
   },
   {
     "id": "MENU_000488",
@@ -667,9 +667,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "冥王的敬酒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Minh vuong kinh ruou",
+    "abbrev": "M.Ruou",
+    "status": "done"
   },
   {
     "id": "MENU_0004AE",
@@ -679,9 +679,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗之眼",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mat bong toi",
+    "abbrev": "Mat",
+    "status": "done"
   },
   {
     "id": "MENU_0004C1",
@@ -691,9 +691,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "轉運咒",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chuyen van",
+    "abbrev": "Van",
+    "status": "done"
   },
   {
     "id": "MENU_0004D4",
@@ -703,9 +703,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "夢魘",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ac mong",
+    "abbrev": "AM",
+    "status": "done"
   },
   {
     "id": "MENU_0004E7",
@@ -715,9 +715,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "痲痺光線",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tia te liet",
+    "abbrev": "Tia",
+    "status": "done"
   },
   {
     "id": "MENU_0004FA",
@@ -727,9 +727,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "回復体力",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hoi phuc the luc",
+    "abbrev": "Hoi",
+    "status": "done"
   },
   {
     "id": "MENU_00050D",
@@ -739,9 +739,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗炸彈",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bom bong toi",
+    "abbrev": "Bom",
+    "status": "done"
   },
   {
     "id": "MENU_000520",
@@ -751,9 +751,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "冥界使者的牽引",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dan dat su gia minh gioi",
+    "abbrev": "Dan Linh",
+    "status": "done"
   },
   {
     "id": "MENU_000533",
@@ -763,8 +763,8 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "死神的呼喚",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Loi goi tu than",
+    "abbrev": "Goi",
+    "status": "done"
   }
 ]
