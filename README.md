@@ -1,6 +1,6 @@
 # GSE — Graystone Saga (魔界之泉) bản tiếng Việt không dấu
 
-Repo GitHub: **GSE** — fan translation DOS → tiếng Việt không dấu (ASCII + viết tắt).
+Repo GitHub: [thanhthien-it-vn/gse](https://github.com/thanhthien-it-vn/gse)
 
 Game gốc: Pegasus Japan 1994, bản DOS Đài Loan (GSE).  
 Cài đặt tham chiếu: `D:\Game\GSE\Installed`
@@ -56,12 +56,10 @@ git commit -m "Initial GSE-VN translation scaffold"
 Tạo repo trên GitHub (vd. `gse-vietnamese`), rồi:
 
 ```bat
-git remote add origin https://github.com/<ten-github>/GSE.git
+git remote add origin https://github.com/thanhthien-it-vn/gse.git
 git branch -M main
 git push -u origin main
 ```
-
-Thay `<ten-github>` bằng username GitHub của bạn (vd. `ThanhThien`).
 
 ## Trạng thái
 
