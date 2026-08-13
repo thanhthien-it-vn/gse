@@ -1,0 +1,21 @@
+---
+description: Quy tac dich GSE sang tieng Viet khong dau (JSON translations)
+globs: translations/**/*.json
+alwaysApply: false
+---
+
+# GSE Translation Rules
+
+- Doc `docs/HUONG-DAN-VIET-TAT.md` truoc khi dich.
+- Moi entry JSON: dien `translated` (day du) va `abbrev` (trong game).
+- `abbrev` chi dung ASCII a-z A-Z 0-9 space — KHONG dau tieng Viet.
+- Bat buoc: `len(abbrev) <= ascii_max` (neu thieu field, uoc ~ raw_bytes/2).
+- Giu nguyen `id`, `offset`, `raw_hex`, `file` — chi sua translated/abbrev/status.
+- `status`: "pending" | "sample" | "done"
+- Ten phep/vat pham dong bo voi bang viet tat co dinh.
+
+Vi du:
+- original: 火球術, ascii_max: 4 -> abbrev: "C.Lu" hoac "Lua"
+- original: 聖藥 -> abbrev: "T.Th" (Thuoc than)
+
+Commit message: `dich menu.json: batch 1` (tieng Viet khong dau OK)
