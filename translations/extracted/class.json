@@ -7,9 +7,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "劍士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem si",
+    "abbrev": "KS",
+    "status": "done"
   },
   {
     "id": "CLASS_000046",
@@ -19,9 +19,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "戰士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chien si",
+    "abbrev": "ZS",
+    "status": "done"
   },
   {
     "id": "CLASS_00008C",
@@ -31,9 +31,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "守護神",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than ho menh",
+    "abbrev": "T.Ho",
+    "status": "done"
   },
   {
     "id": "CLASS_0000D2",
@@ -43,9 +43,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "騎士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky si",
+    "abbrev": "QS",
+    "status": "done"
   },
   {
     "id": "CLASS_000118",
@@ -55,9 +55,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "高階騎士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky si cao cap",
+    "abbrev": "KC",
+    "status": "done"
   },
   {
     "id": "CLASS_00015E",
@@ -67,9 +67,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "聖潔騎士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky si thanh",
+    "abbrev": "KS",
+    "status": "done"
   },
   {
     "id": "CLASS_0001A4",
@@ -79,9 +79,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "牧師",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Muc su",
+    "abbrev": "MS",
+    "status": "done"
   },
   {
     "id": "CLASS_0001EA",
@@ -91,9 +91,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "聖者",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thanh gia",
+    "abbrev": "SG",
+    "status": "done"
   },
   {
     "id": "CLASS_000230",
@@ -103,9 +103,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "教宗",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giao tong",
+    "abbrev": "GT",
+    "status": "done"
   },
   {
     "id": "CLASS_000276",
@@ -115,9 +115,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "長老",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Truong lao",
+    "abbrev": "TL",
+    "status": "done"
   },
   {
     "id": "CLASS_0002BC",
@@ -127,9 +127,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "法師",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep su",
+    "abbrev": "PS",
+    "status": "done"
   },
   {
     "id": "CLASS_000302",
@@ -139,9 +139,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "魔法師",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ma phap su",
+    "abbrev": "MPS",
+    "status": "done"
   },
   {
     "id": "CLASS_000348",
@@ -151,9 +151,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "弓箭手",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Cung thu",
+    "abbrev": "CT",
+    "status": "done"
   },
   {
     "id": "CLASS_00038E",
@@ -163,9 +163,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "神射手",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than xa",
+    "abbrev": "TX",
+    "status": "done"
   },
   {
     "id": "CLASS_0003D4",
@@ -175,9 +175,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "突擊手",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dot kich",
+    "abbrev": "DK",
+    "status": "done"
   },
   {
     "id": "CLASS_00041A",
@@ -187,9 +187,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "武士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vo si",
+    "abbrev": "VS",
+    "status": "done"
   },
   {
     "id": "CLASS_000460",
@@ -199,9 +199,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "劍擊領隊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Doi truong kiem",
+    "abbrev": "D.truo",
+    "status": "done"
   },
   {
     "id": "CLASS_0004A6",
@@ -211,9 +211,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "光明領隊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Doi truong sang",
+    "abbrev": "D.truo",
+    "status": "done"
   },
   {
     "id": "CLASS_0004EC",
@@ -223,9 +223,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "技師",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky su",
+    "abbrev": "Ks",
+    "status": "done"
   },
   {
     "id": "CLASS_000532",
@@ -235,9 +235,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "靈幻技師",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky su linh",
+    "abbrev": "K.su",
+    "status": "done"
   },
   {
     "id": "CLASS_000578",
@@ -247,9 +247,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法詩人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thi si phep",
+    "abbrev": "T.si",
+    "status": "done"
   },
   {
     "id": "CLASS_0005BE",
@@ -259,9 +259,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "天界詩人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thi si thien",
+    "abbrev": "T.si",
+    "status": "done"
   },
   {
     "id": "CLASS_000604",
@@ -271,9 +271,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "小偷",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Trom cap",
+    "abbrev": "TC",
+    "status": "done"
   },
   {
     "id": "CLASS_00064A",
@@ -283,9 +283,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "神偷",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than trom",
+    "abbrev": "TT",
+    "status": "done"
   },
   {
     "id": "CLASS_000690",
@@ -295,9 +295,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔法騎士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky si phep",
+    "abbrev": "K.si",
+    "status": "done"
   },
   {
     "id": "CLASS_0006D6",
@@ -307,9 +307,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "驅魔騎士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky si tru ma",
+    "abbrev": "KS Ma",
+    "status": "done"
   },
   {
     "id": "CLASS_00071C",
@@ -319,9 +319,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "聖潔精靈騎士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky si tinh linh thanh",
+    "abbrev": "KS TL",
+    "status": "done"
   },
   {
     "id": "CLASS_000762",
@@ -331,9 +331,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "妖精使者",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Su gia yeu",
+    "abbrev": "SG Yeu",
+    "status": "done"
   },
   {
     "id": "CLASS_0007A8",
@@ -343,9 +343,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "商人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong nhan",
+    "abbrev": "TN",
+    "status": "done"
   },
   {
     "id": "CLASS_0007EE",
@@ -355,9 +355,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗戰士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chien si toi",
+    "abbrev": "CS Toi",
+    "status": "done"
   },
   {
     "id": "CLASS_000834",
@@ -367,9 +367,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神聖戰士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chien si than",
+    "abbrev": "C.si",
+    "status": "done"
   },
   {
     "id": "CLASS_00087A",
@@ -379,9 +379,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗騎士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky si toi",
+    "abbrev": "KS Toi",
+    "status": "done"
   },
   {
     "id": "CLASS_0008C0",
@@ -391,9 +391,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "格鬥牧師",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Muc su dau",
+    "abbrev": "MS Dau",
+    "status": "done"
   },
   {
     "id": "CLASS_000906",
@@ -403,9 +403,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "絕地長老",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Truong lao tuyet",
+    "abbrev": "T.lao",
+    "status": "done"
   },
   {
     "id": "CLASS_00094C",
@@ -415,9 +415,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "格鬥師",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Su dau",
+    "abbrev": "SD",
+    "status": "done"
   },
   {
     "id": "CLASS_000992",
@@ -427,9 +427,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "劍擊博士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tien sinh kiem",
+    "abbrev": "T.sinh",
+    "status": "done"
   },
   {
     "id": "CLASS_0009D8",
@@ -439,9 +439,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "神聖領主",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Lanh chua than",
+    "abbrev": "L.chua",
+    "status": "done"
   },
   {
     "id": "CLASS_000A1E",
@@ -451,9 +451,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "維爾京騎士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky si Virgin",
+    "abbrev": "KS Vir",
+    "status": "done"
   },
   {
     "id": "CLASS_000A64",
@@ -463,9 +463,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "巫師",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vu su",
+    "abbrev": "Vu",
+    "status": "done"
   },
   {
     "id": "CLASS_000AAA",
@@ -475,9 +475,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "格鬥傀儡",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bup be dau",
+    "abbrev": "BB Dau",
+    "status": "done"
   },
   {
     "id": "CLASS_000AF0",
@@ -487,9 +487,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "史萊姆",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Slime",
+    "abbrev": "SL",
+    "status": "done"
   },
   {
     "id": "CLASS_000B36",
@@ -499,9 +499,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "冰龍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bang long",
+    "abbrev": "BL",
+    "status": "done"
   },
   {
     "id": "CLASS_000B7C",
@@ -511,9 +511,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "布拉布",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Brab",
+    "abbrev": "Brab",
+    "status": "done"
   },
   {
     "id": "CLASS_000BC2",
@@ -523,9 +523,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "烈燄布拉布",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Brab hoa",
+    "abbrev": "B.Hoa",
+    "status": "done"
   },
   {
     "id": "CLASS_000C08",
@@ -535,9 +535,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "血紅蚯蚓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giun do",
+    "abbrev": "G.Do",
+    "status": "done"
   },
   {
     "id": "CLASS_000C4E",
@@ -547,9 +547,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "沙漠蚯蚓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giun cat",
+    "abbrev": "G.Cat",
+    "status": "done"
   },
   {
     "id": "CLASS_000C94",
@@ -559,9 +559,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "普撒頭佗",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Psathuta",
+    "abbrev": "Psath",
+    "status": "done"
   },
   {
     "id": "CLASS_000CDA",
@@ -571,9 +571,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "石頭蟲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bo da",
+    "abbrev": "B.Da",
+    "status": "done"
   },
   {
     "id": "CLASS_000D20",
@@ -583,9 +583,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "傀儡人形",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nguoi go",
+    "abbrev": "N.Go",
+    "status": "done"
   },
   {
     "id": "CLASS_000D66",
@@ -595,9 +595,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "耶魯倭提",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Yeruwati",
+    "abbrev": "Yeru",
+    "status": "done"
   },
   {
     "id": "CLASS_000DAC",
@@ -607,9 +607,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "狼戰士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Soi chien",
+    "abbrev": "S.ch",
+    "status": "done"
   },
   {
     "id": "CLASS_000DF2",
@@ -619,9 +619,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "哥普林",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Goblin",
+    "abbrev": "Gob",
+    "status": "done"
   },
   {
     "id": "CLASS_000E38",
@@ -631,9 +631,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "歐古",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ogu",
+    "abbrev": "OG",
+    "status": "done"
   },
   {
     "id": "CLASS_000E7E",
@@ -643,9 +643,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑魯歐古",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ogu den",
+    "abbrev": "O.Den",
+    "status": "done"
   },
   {
     "id": "CLASS_000EC4",
@@ -655,9 +655,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "灰面巨人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khong lo xam",
+    "abbrev": "KL Xam",
+    "status": "done"
   },
   {
     "id": "CLASS_000F0A",
@@ -667,9 +667,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "玉面巨人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khong lo ngoc",
+    "abbrev": "K.lo",
+    "status": "done"
   },
   {
     "id": "CLASS_000F50",
@@ -679,9 +679,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "活殭屍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Xac song",
+    "abbrev": "XS",
+    "status": "done"
   },
   {
     "id": "CLASS_000F96",
@@ -691,9 +691,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "銀殭屍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Xac bac",
+    "abbrev": "XB",
+    "status": "done"
   },
   {
     "id": "CLASS_000FDC",
@@ -703,9 +703,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "藍殭屍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Xac xanh",
+    "abbrev": "XX",
+    "status": "done"
   },
   {
     "id": "CLASS_001022",
@@ -715,9 +715,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "蜘蛛精",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhen tinh",
+    "abbrev": "NT",
+    "status": "done"
   },
   {
     "id": "CLASS_001068",
@@ -727,9 +727,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "毒蠍怪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bo cap doc",
+    "abbrev": "B.ca",
+    "status": "done"
   },
   {
     "id": "CLASS_0010AE",
@@ -739,9 +739,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "龍蜻蜓",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chuon chuon",
+    "abbrev": "CC",
+    "status": "done"
   },
   {
     "id": "CLASS_0010F4",
@@ -751,9 +751,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "骷髏劍客",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vu khi xuong",
+    "abbrev": "V.khi",
+    "status": "done"
   },
   {
     "id": "CLASS_00113A",
@@ -763,9 +763,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "殭屍戰士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Xac chien",
+    "abbrev": "XC",
+    "status": "done"
   },
   {
     "id": "CLASS_001180",
@@ -775,9 +775,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "幽冥法師",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phep su u minh",
+    "abbrev": "PS UM",
+    "status": "done"
   },
   {
     "id": "CLASS_0011C6",
@@ -787,9 +787,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "刑天衛士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ve binh Hinh Thien",
+    "abbrev": "VB HT",
+    "status": "done"
   },
   {
     "id": "CLASS_00120C",
@@ -799,9 +799,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗銀鷹",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ung bac toi",
+    "abbrev": "UB Toi",
+    "status": "done"
   },
   {
     "id": "CLASS_001252",
@@ -811,9 +811,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "翼龍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khung long canh",
+    "abbrev": "Kl",
+    "status": "done"
   },
   {
     "id": "CLASS_001298",
@@ -823,9 +823,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "影骷髏",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Xuong bong",
+    "abbrev": "X.bo",
+    "status": "done"
   },
   {
     "id": "CLASS_0012DE",
@@ -835,9 +835,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗幽靈",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ma toi",
+    "abbrev": "Ma",
+    "status": "done"
   },
   {
     "id": "CLASS_001324",
@@ -847,9 +847,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "幽靈鬼",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ma quy",
+    "abbrev": "MQ",
+    "status": "done"
   },
   {
     "id": "CLASS_00136A",
@@ -859,9 +859,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "翼猴",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khi canh",
+    "abbrev": "KC",
+    "status": "done"
   },
   {
     "id": "CLASS_0013B0",
@@ -871,9 +871,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "翼猿",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Vuon canh",
+    "abbrev": "VC",
+    "status": "done"
   },
   {
     "id": "CLASS_0013F6",
@@ -883,9 +883,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "狼爵士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Soi tuoc",
+    "abbrev": "S.tu",
+    "status": "done"
   },
   {
     "id": "CLASS_00143C",
@@ -895,9 +895,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "沃克姆",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Wokum",
+    "abbrev": "Woku",
+    "status": "done"
   },
   {
     "id": "CLASS_001482",
@@ -907,9 +907,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "寒石怪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Quai da lanh",
+    "abbrev": "Q.da",
+    "status": "done"
   },
   {
     "id": "CLASS_0014C8",
@@ -919,9 +919,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "鐵怪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Quai sat",
+    "abbrev": "QS",
+    "status": "done"
   },
   {
     "id": "CLASS_00150E",
@@ -931,9 +931,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "塔洛斯",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Talos",
+    "abbrev": "Talo",
+    "status": "done"
   },
   {
     "id": "CLASS_001554",
@@ -943,9 +943,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "查安班",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chaanban",
+    "abbrev": "Chaa",
+    "status": "done"
   },
   {
     "id": "CLASS_00159A",
@@ -955,9 +955,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "銀面巨人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khong lo bac",
+    "abbrev": "KL Bac",
+    "status": "done"
   },
   {
     "id": "CLASS_0015E0",
@@ -967,9 +967,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "藍面巨人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khong lo xanh",
+    "abbrev": "K.lo",
+    "status": "done"
   },
   {
     "id": "CLASS_001626",
@@ -979,9 +979,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "蜥蜴人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nguoi thach",
+    "abbrev": "NT",
+    "status": "done"
   },
   {
     "id": "CLASS_00166C",
@@ -991,9 +991,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "雪狼",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Soi tuyet",
+    "abbrev": "ST",
+    "status": "done"
   },
   {
     "id": "CLASS_0016B2",
@@ -1003,9 +1003,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "人魚怪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Quai nhan ngu",
+    "abbrev": "NN",
+    "status": "done"
   },
   {
     "id": "CLASS_0016F8",
@@ -1015,9 +1015,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗劍士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem si toi",
+    "abbrev": "KS Toi",
+    "status": "done"
   },
   {
     "id": "CLASS_00173E",
@@ -1027,9 +1027,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "劍擊者",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Kiem si",
+    "abbrev": "KS",
+    "status": "done"
   },
   {
     "id": "CLASS_001784",
@@ -1039,9 +1039,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "蝙蝠怪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Quai doi",
+    "abbrev": "QD",
+    "status": "done"
   },
   {
     "id": "CLASS_0017CA",
@@ -1051,9 +1051,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "淘氣鬼",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tinh nghich",
+    "abbrev": "TN",
+    "status": "done"
   },
   {
     "id": "CLASS_001810",
@@ -1063,9 +1063,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金屬怪物",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Quai kim loai",
+    "abbrev": "QKL",
+    "status": "done"
   },
   {
     "id": "CLASS_001856",
@@ -1075,9 +1075,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "木乃伊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Xac uop",
+    "abbrev": "XU",
+    "status": "done"
   },
   {
     "id": "CLASS_00189C",
@@ -1087,9 +1087,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "毒蜥蜴怪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thach son doc",
+    "abbrev": "TS Doc",
+    "status": "done"
   },
   {
     "id": "CLASS_0018E2",
@@ -1099,9 +1099,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "毒菌怪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nam doc",
+    "abbrev": "ND",
+    "status": "done"
   },
   {
     "id": "CLASS_001928",
@@ -1111,9 +1111,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "邪眼怪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mat ac",
+    "abbrev": "MA",
+    "status": "done"
   },
   {
     "id": "CLASS_00196E",
@@ -1123,9 +1123,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "草原之龍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Long dong co",
+    "abbrev": "L.Co",
+    "status": "done"
   },
   {
     "id": "CLASS_0019B4",
@@ -1135,9 +1135,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "烈炎之龍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Long hoa",
+    "abbrev": "L.Hoa",
+    "status": "done"
   },
   {
     "id": "CLASS_0019FA",
@@ -1147,9 +1147,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "憂鬱之龍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Long u bu",
+    "abbrev": "L.UB",
+    "status": "done"
   },
   {
     "id": "CLASS_001A40",
@@ -1159,9 +1159,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "牛頭人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nguoi bo",
+    "abbrev": "NB",
+    "status": "done"
   },
   {
     "id": "CLASS_001A86",
@@ -1171,9 +1171,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "拉米耶路",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Lamiel",
+    "abbrev": "Lamiel",
+    "status": "done"
   },
   {
     "id": "CLASS_001ACC",
@@ -1183,9 +1183,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "巴沙卡",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bashaka",
+    "abbrev": "Bash",
+    "status": "done"
   },
   {
     "id": "CLASS_001B12",
@@ -1195,9 +1195,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "水母怪",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Sua bien",
+    "abbrev": "SB",
+    "status": "done"
   },
   {
     "id": "CLASS_001B58",
@@ -1207,9 +1207,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "墮落天使",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thien su sa nga",
+    "abbrev": "TS Sa",
+    "status": "done"
   },
   {
     "id": "CLASS_001B9E",
@@ -1219,9 +1219,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "煤謬絲",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Memus",
+    "abbrev": "Memu",
+    "status": "done"
   },
   {
     "id": "CLASS_001BE4",
@@ -1231,9 +1231,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "斬搏其爾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Zanbochir",
+    "abbrev": "Zanbo",
+    "status": "done"
   },
   {
     "id": "CLASS_001C2A",
@@ -1243,9 +1243,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "邪神",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Than ac",
+    "abbrev": "TA",
+    "status": "done"
   },
   {
     "id": "CLASS_001C70",
@@ -1255,9 +1255,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "阿修塔爾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ashtar",
+    "abbrev": "Ashtar",
+    "status": "done"
   },
   {
     "id": "CLASS_001CB6",
@@ -1267,9 +1267,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "人面獅身",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan su tu",
+    "abbrev": "NST",
+    "status": "done"
   },
   {
     "id": "CLASS_001CFC",
@@ -1279,9 +1279,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "人類",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nhan loai",
+    "abbrev": "NL",
+    "status": "done"
   },
   {
     "id": "CLASS_001D42",
@@ -1291,9 +1291,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "太陽巨人",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Khong lo mat troi",
+    "abbrev": "KL MT",
+    "status": "done"
   },
   {
     "id": "CLASS_001D88",
@@ -1303,9 +1303,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "狙擊手",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ban tia",
+    "abbrev": "BT",
+    "status": "done"
   },
   {
     "id": "CLASS_001DCE",
@@ -1315,9 +1315,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗靈魂",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Hon toi",
+    "abbrev": "HT",
+    "status": "done"
   },
   {
     "id": "CLASS_00208A",
@@ -1327,9 +1327,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "教士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Giao si",
+    "abbrev": "GS",
+    "status": "done"
   },
   {
     "id": "CLASS_0020D0",
@@ -1339,9 +1339,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "主教",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chu giao",
+    "abbrev": "CG",
+    "status": "done"
   },
   {
     "id": "CLASS_00215C",
@@ -1351,9 +1351,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "修士",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tu si",
+    "abbrev": "TS",
+    "status": "done"
   },
   {
     "id": "CLASS_002274",
@@ -1363,8 +1363,8 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "女巫",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Nu phu thuy",
+    "abbrev": "Np",
+    "status": "done"
   }
 ]

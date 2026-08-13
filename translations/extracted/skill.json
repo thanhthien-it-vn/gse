@@ -7,9 +7,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "二段斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem hai doan",
+    "abbrev": "2DD",
+    "status": "done"
   },
   {
     "id": "SKILL_000036",
@@ -19,9 +19,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "弧裂斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem vong cung",
+    "abbrev": "Chem",
+    "status": "done"
   },
   {
     "id": "SKILL_000051",
@@ -31,9 +31,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "地裂斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem cat dat",
+    "abbrev": "Cat",
+    "status": "done"
   },
   {
     "id": "SKILL_00006C",
@@ -43,9 +43,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "水裂斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem cat nuoc",
+    "abbrev": "Nuoc",
+    "status": "done"
   },
   {
     "id": "SKILL_000087",
@@ -55,9 +55,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "牙龍亂舞斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem ran loan vu",
+    "abbrev": "Ran",
+    "status": "done"
   },
   {
     "id": "SKILL_0000A2",
@@ -67,9 +67,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "爆裂斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem no",
+    "abbrev": "No",
+    "status": "done"
   },
   {
     "id": "SKILL_0000BD",
@@ -79,9 +79,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "崇淒裂斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem le thuong",
+    "abbrev": "Le",
+    "status": "done"
   },
   {
     "id": "SKILL_0000F3",
@@ -91,9 +91,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "十字斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem thap tu",
+    "abbrev": "Thap",
+    "status": "done"
   },
   {
     "id": "SKILL_00010E",
@@ -103,9 +103,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "破浪斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem pha song",
+    "abbrev": "Song",
+    "status": "done"
   },
   {
     "id": "SKILL_000129",
@@ -115,9 +115,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "雷電斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem set dien",
+    "abbrev": "Set",
+    "status": "done"
   },
   {
     "id": "SKILL_000144",
@@ -127,9 +127,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "鐵旋斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem xoay sat",
+    "abbrev": "Xoay",
+    "status": "done"
   },
   {
     "id": "SKILL_00015F",
@@ -139,9 +139,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "芙裂斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem phu liet",
+    "abbrev": "Phu",
+    "status": "done"
   },
   {
     "id": "SKILL_00017A",
@@ -151,9 +151,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "火燄斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem hoa",
+    "abbrev": "Hoa",
+    "status": "done"
   },
   {
     "id": "SKILL_000195",
@@ -163,9 +163,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "閃電斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem set",
+    "abbrev": "Set",
+    "status": "done"
   },
   {
     "id": "SKILL_0001CB",
@@ -175,9 +175,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "連環斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem lien hoan",
+    "abbrev": "Lien",
+    "status": "done"
   },
   {
     "id": "SKILL_0001E6",
@@ -187,9 +187,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "終極斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem cuc han",
+    "abbrev": "Cuc",
+    "status": "done"
   },
   {
     "id": "SKILL_000201",
@@ -199,9 +199,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "爆擊斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem bao kich",
+    "abbrev": "Bao",
+    "status": "done"
   },
   {
     "id": "SKILL_000237",
@@ -211,9 +211,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "裂神斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem than",
+    "abbrev": "Than",
+    "status": "done"
   },
   {
     "id": "SKILL_000252",
@@ -223,9 +223,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "穿心擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dan xuyen tim",
+    "abbrev": "Tim",
+    "status": "done"
   },
   {
     "id": "SKILL_00026D",
@@ -235,9 +235,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "岩龍斬",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Chem long da",
+    "abbrev": "Da",
+    "status": "done"
   },
   {
     "id": "SKILL_0002A3",
@@ -247,9 +247,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "連環刺",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dam lien hoan",
+    "abbrev": "Dam",
+    "status": "done"
   },
   {
     "id": "SKILL_0002BE",
@@ -259,9 +259,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "追蹤槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong truy kich",
+    "abbrev": "Truy",
+    "status": "done"
   },
   {
     "id": "SKILL_0002D9",
@@ -271,9 +271,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "寒冰槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong bang gia",
+    "abbrev": "Bang",
+    "status": "done"
   },
   {
     "id": "SKILL_0002F4",
@@ -283,9 +283,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "降龍槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong ha long",
+    "abbrev": "Long",
+    "status": "done"
   },
   {
     "id": "SKILL_00030F",
@@ -295,9 +295,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雷霆一擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Don set don",
+    "abbrev": "Set",
+    "status": "done"
   },
   {
     "id": "SKILL_00032A",
@@ -307,9 +307,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "追魂槍",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuong truy hon",
+    "abbrev": "Hon",
+    "status": "done"
   },
   {
     "id": "SKILL_000345",
@@ -319,9 +319,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "天絕地滅",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Troi dat diet",
+    "abbrev": "TDiet",
+    "status": "done"
   },
   {
     "id": "SKILL_00037B",
@@ -331,9 +331,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "雙迴箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten xoay doi",
+    "abbrev": "Doi",
+    "status": "done"
   },
   {
     "id": "SKILL_000396",
@@ -343,9 +343,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "黑暗箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten bong toi",
+    "abbrev": "Toi",
+    "status": "done"
   },
   {
     "id": "SKILL_0003B1",
@@ -355,9 +355,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "裂雲箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten xe may",
+    "abbrev": "May",
+    "status": "done"
   },
   {
     "id": "SKILL_0003CC",
@@ -367,9 +367,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "穿心箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten xuyen tim",
+    "abbrev": "Tim",
+    "status": "done"
   },
   {
     "id": "SKILL_0003E7",
@@ -379,9 +379,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "射擊彈",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dan ban",
+    "abbrev": "Ban",
+    "status": "done"
   },
   {
     "id": "SKILL_000402",
@@ -391,9 +391,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "柳心箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten luu tam",
+    "abbrev": "Luu",
+    "status": "done"
   },
   {
     "id": "SKILL_00041D",
@@ -403,9 +403,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "終極箭",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ten cuc han",
+    "abbrev": "Cuc",
+    "status": "done"
   },
   {
     "id": "SKILL_000438",
@@ -415,9 +415,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "毆打",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dan dam",
+    "abbrev": "Dd",
+    "status": "done"
   },
   {
     "id": "SKILL_000453",
@@ -427,9 +427,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "流影擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Don luu anh",
+    "abbrev": "Anh",
+    "status": "done"
   },
   {
     "id": "SKILL_00046E",
@@ -439,9 +439,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "昇破",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thang pha",
+    "abbrev": "TP",
+    "status": "done"
   },
   {
     "id": "SKILL_000489",
@@ -451,9 +451,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "雷破",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Set pha",
+    "abbrev": "SP",
+    "status": "done"
   },
   {
     "id": "SKILL_0004A4",
@@ -463,9 +463,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "龍破",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Long pha",
+    "abbrev": "LP",
+    "status": "done"
   },
   {
     "id": "SKILL_0004BF",
@@ -475,9 +475,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "炎狼擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Don soi lua",
+    "abbrev": "Lua",
+    "status": "done"
   },
   {
     "id": "SKILL_0004DA",
@@ -487,9 +487,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "昇破閃光彈",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Dan sang thang pha",
+    "abbrev": "S.TP",
+    "status": "done"
   },
   {
     "id": "SKILL_0004F5",
@@ -499,9 +499,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "霸道真武擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Don chan vo ba dao",
+    "abbrev": "Ba Dao",
+    "status": "done"
   },
   {
     "id": "SKILL_000510",
@@ -511,9 +511,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "柏可亂舞",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Boco loan vu",
+    "abbrev": "Boco",
+    "status": "done"
   },
   {
     "id": "SKILL_00052B",
@@ -523,9 +523,9 @@
     "raw_bytes": 12,
     "ascii_max": 10,
     "original": "柏魯柏魯柏魯",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Beru beru beru",
+    "abbrev": "Beru",
+    "status": "done"
   },
   {
     "id": "SKILL_000546",
@@ -535,9 +535,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黏性攻擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tan cong dinh",
+    "abbrev": "Dinh",
+    "status": "done"
   },
   {
     "id": "SKILL_000561",
@@ -547,9 +547,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "毒性攻擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tan cong doc",
+    "abbrev": "Doc",
+    "status": "done"
   },
   {
     "id": "SKILL_00057C",
@@ -559,9 +559,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "毒性束縛",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Troi doc",
+    "abbrev": "T.Doc",
+    "status": "done"
   },
   {
     "id": "SKILL_000597",
@@ -571,9 +571,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "痲痺",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Te liet",
+    "abbrev": "TL",
+    "status": "done"
   },
   {
     "id": "SKILL_0005B2",
@@ -583,9 +583,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗之眼",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mat bong toi",
+    "abbrev": "Mat",
+    "status": "done"
   },
   {
     "id": "SKILL_0005CD",
@@ -595,9 +595,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "魔眼之力",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Suc mat ma",
+    "abbrev": "Mat",
+    "status": "done"
   },
   {
     "id": "SKILL_0005E8",
@@ -607,9 +607,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "砂嵐",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bao cat",
+    "abbrev": "BC",
+    "status": "done"
   },
   {
     "id": "SKILL_000603",
@@ -619,9 +619,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "盲術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Mu quang",
+    "abbrev": "MQ",
+    "status": "done"
   },
   {
     "id": "SKILL_00061E",
@@ -631,9 +631,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "黑暗打擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Don bong toi",
+    "abbrev": "Toi",
+    "status": "done"
   },
   {
     "id": "SKILL_000639",
@@ -643,9 +643,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "病氣攻擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tan cong benh",
+    "abbrev": "Benh",
+    "status": "done"
   },
   {
     "id": "SKILL_000654",
@@ -655,9 +655,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "石化攻擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tan cong hoa da",
+    "abbrev": "Da",
+    "status": "done"
   },
   {
     "id": "SKILL_00066F",
@@ -667,9 +667,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "石化光線",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tia hoa da",
+    "abbrev": "Da",
+    "status": "done"
   },
   {
     "id": "SKILL_00068A",
@@ -679,9 +679,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "暴亂",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Bao loan",
+    "abbrev": "BL",
+    "status": "done"
   },
   {
     "id": "SKILL_0006A5",
@@ -691,9 +691,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "拳擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Quyen",
+    "abbrev": "Q",
+    "status": "done"
   },
   {
     "id": "SKILL_0006C0",
@@ -703,9 +703,9 @@
     "raw_bytes": 4,
     "ascii_max": 2,
     "original": "騷擾",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Quay roi",
+    "abbrev": "QR",
+    "status": "done"
   },
   {
     "id": "SKILL_0006DB",
@@ -715,9 +715,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "暗黑攻擊",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tan cong toi",
+    "abbrev": "Toi",
+    "status": "done"
   },
   {
     "id": "SKILL_0006F6",
@@ -727,9 +727,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "邪惡之術",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Thuat ac",
+    "abbrev": "Ac",
+    "status": "done"
   },
   {
     "id": "SKILL_000711",
@@ -739,9 +739,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "金屬雷射",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Tia laser kim",
+    "abbrev": "Laser",
+    "status": "done"
   },
   {
     "id": "SKILL_00072C",
@@ -751,9 +751,9 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "龍之技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky thuat long",
+    "abbrev": "Long",
+    "status": "done"
   },
   {
     "id": "SKILL_000747",
@@ -763,9 +763,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "拉米耶魯技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky thuat Lamiel",
+    "abbrev": "Lamiel",
+    "status": "done"
   },
   {
     "id": "SKILL_000762",
@@ -775,9 +775,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "別力亞路技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky thuat Belial",
+    "abbrev": "Belial",
+    "status": "done"
   },
   {
     "id": "SKILL_00077D",
@@ -787,9 +787,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "梅謬斯技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky thuat Memus",
+    "abbrev": "Memus",
+    "status": "done"
   },
   {
     "id": "SKILL_000798",
@@ -799,9 +799,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "雷奇翁技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky thuat Lichion",
+    "abbrev": "K.thua",
+    "status": "done"
   },
   {
     "id": "SKILL_0007B3",
@@ -811,9 +811,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "阿修達諾技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky thuat Ashtaroth",
+    "abbrev": "Ashtar",
+    "status": "done"
   },
   {
     "id": "SKILL_0007CE",
@@ -823,9 +823,9 @@
     "raw_bytes": 8,
     "ascii_max": 6,
     "original": "吉索魯技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky thuat Gisul",
+    "abbrev": "Gisul",
+    "status": "done"
   },
   {
     "id": "SKILL_0007E9",
@@ -835,9 +835,9 @@
     "raw_bytes": 14,
     "ascii_max": 12,
     "original": "魔法使用反擊技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phan cong khi dung phep",
+    "abbrev": "PC Phep",
+    "status": "done"
   },
   {
     "id": "SKILL_000804",
@@ -847,9 +847,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "牧師反擊技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Phan cong muc su",
+    "abbrev": "PC MS",
+    "status": "done"
   },
   {
     "id": "SKILL_00081F",
@@ -859,9 +859,9 @@
     "raw_bytes": 10,
     "ascii_max": 8,
     "original": "火燄龍之技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky thuat hoa long",
+    "abbrev": "H.Long",
+    "status": "done"
   },
   {
     "id": "SKILL_00083A",
@@ -871,8 +871,8 @@
     "raw_bytes": 6,
     "ascii_max": 4,
     "original": "火龍技",
-    "translated": "",
-    "abbrev": "",
-    "status": "pending"
+    "translated": "Ky thuat long lua",
+    "abbrev": "K.th",
+    "status": "done"
   }
 ]
